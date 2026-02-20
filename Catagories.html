@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+  <title>Nakul Sahu Art | Projects</title>
+
+  <meta name="description" content="Arduino, DIY, and Art projects by Nakul Sahu. Step-by-step tutorials with videos, materials, and optional code/circuit diagrams." />
+  <meta name="author" content="Nakul Sahu" />
+
+  <!-- Same theme + header -->
+  <link rel="stylesheet" href="home.css" />
+  <!-- Page-only styling (we will do next) -->
+  <link rel="stylesheet" href="Catagories.css" />
+</head>
+
+<body>
+  <!-- ===== Header (same as Home) ===== -->
+  <header class="header">
+    <a class="brand" href="home.html" aria-label="Nakul Sahu Art Home">
+      <img class="brand-logo" src="assets/logo.png" alt="Nakul Sahu Art logo" />
+      <div class="brand-stack">
+        <div class="brand-name">Nakul Sahu Art</div>
+      </div>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">Menu</button>
+
+    <nav class="nav" id="siteNav">
+      <a class="nav-link" href="home.html">Home</a>
+      <a class="nav-link active" href="Catagories.html">Projects</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-soft" href="https://www.youtube.com/@nakulsahuart" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <button class="btn btn-ghost" id="themeToggle" type="button" aria-label="Toggle theme">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Page Top ===== -->
+    <section class="section page-top" id="projects">
+      <div class="container-wide">
+        <div class="page-head">
+          <h1 class="page-title">Projects</h1>
+          <p class="muted">Browse all projects like YouTube. Click any card to open the full tutorial viewer.</p>
+        </div>
+
+        <div class="top-controls">
+          <!-- category toggles -->
+          <div class="chip-row" aria-label="Category filter">
+            <button class="chip active" data-filter="all" type="button">All</button>
+            <button class="chip" data-filter="arduino" type="button">Arduino</button>
+            <button class="chip" data-filter="math" type="button">Maths</button>
+            <button class="chip" data-filter="chemistry" type="button">Chemistry</button>
+            <button class="chip" data-filter="geography" type="button">Geography</button>
+            <button class="chip" data-filter="sst" type="button">SST</button>
+            <button class="chip" data-filter="biology" type="button">Biology</button>
+            <button class="chip" data-filter="evs" type="button">EVS</button>
+            <button class="chip" data-filter="physics" type="button">Physics</button>
+          </div>
+
+          <!-- search -->
+          <div class="search">
+            <input id="searchInput" type="search" placeholder="Search projects…" autocomplete="off" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== YouTube-like Grid ===== -->
+    <section class="section">
+      <div class="container-wide">
+        <div class="yt-grid" id="projectGrid">
+
+          <!-- TEMPLATE CARD (JS will clone from JSON later) -->
+          <!-- For now add a few sample cards so layout looks correct -->
+
+          <article class="yt-card"
+            data-category="arduino"
+            data-id="arduino-1"
+            data-title="Arduino Project 1"
+            data-channel="Nakul Sahu Art"
+            data-views="— views"
+            data-age="—"
+            data-video="https://www.youtube.com/embed/zLW45KLaoSA"
+            data-introduction="Intro will come from JSON."
+            data-apparatus="Apparatus will come from JSON."
+            data-procedure="Steps will come from JSON."
+            data-code="Code will come from JSON (Arduino only)."
+            data-circuit="Circuit will come from JSON (Arduino only)."
+            data-evaluation="Evaluation/Notes will come from JSON."
+          >
+            <button class="yt-hit" type="button" aria-label="Open Arduino Project 1">
+              <div class="yt-thumb" style="--img:url('assets/Arduino/A1.jpg')">
+                <span class="yt-duration">—:—</span>
+              </div>
+
+              <div class="yt-meta">
+                <div class="yt-avatar" aria-hidden="true">
+                  <img src="assets/logo.jpg" alt="" />
+                </div>
+
+                <div class="yt-text">
+                  <div class="yt-title">Arduino Project 1</div>
+                  <div class="yt-sub muted">
+                    <span class="yt-channel">Nakul Sahu Art</span>
+                    <span class="yt-dot">•</span>
+                    <span class="yt-views">— views</span>
+                    <span class="yt-dot">•</span>
+                    <span class="yt-age">—</span>
+                  </div>
+                </div>
+
+                <div class="yt-more" aria-hidden="true">⋮</div>
+              </div>
+            </button>
+          </article>
+
+          <article class="yt-card"
+            data-category="diy"
+            data-id="diy-1"
+            data-title="DIY Project 1"
+            data-channel="Nakul Sahu Art"
+            data-views="— views"
+            data-age="—"
+            data-video="https://www.youtube.com/embed/zLW45KLaoSA"
+            data-introduction="Intro will come from JSON."
+            data-apparatus="Materials will come from JSON."
+            data-procedure="Steps will come from JSON."
+            data-code=""
+            data-circuit=""
+            data-evaluation="Evaluation/Notes will come from JSON."
+          >
+            <button class="yt-hit" type="button" aria-label="Open DIY Project 1">
+              <div class="yt-thumb" style="--img:url('assets/DIY/D1.jpg')">
+                <span class="yt-duration">—:—</span>
+              </div>
+
+              <div class="yt-meta">
+                <div class="yt-avatar" aria-hidden="true">
+                  <img src="assets/logo.jpg" alt="" />
+                </div>
+
+                <div class="yt-text">
+                  <div class="yt-title">DIY Project 1</div>
+                  <div class="yt-sub muted">
+                    <span class="yt-channel">Nakul Sahu Art</span>
+                    <span class="yt-dot">•</span>
+                    <span class="yt-views">— views</span>
+                    <span class="yt-dot">•</span>
+                    <span class="yt-age">—</span>
+                  </div>
+                </div>
+
+                <div class="yt-more" aria-hidden="true">⋮</div>
+              </div>
+            </button>
+          </article>
+
+          <article class="yt-card"
+            data-category="art"
+            data-id="art-1"
+            data-title="Art Project 1"
+            data-channel="Nakul Sahu Art"
+            data-views="— views"
+            data-age="—"
+            data-video="https://www.youtube.com/embed/zLW45KLaoSA"
+            data-introduction="Intro will come from JSON."
+            data-apparatus="Materials will come from JSON."
+            data-procedure="Steps will come from JSON."
+            data-code=""
+            data-circuit=""
+            data-evaluation="Evaluation/Notes will come from JSON."
+          >
+            <button class="yt-hit" type="button" aria-label="Open Art Project 1">
+              <div class="yt-thumb" style="--img:url('assets/Art/AR1.jpg')">
+                <span class="yt-duration">—:—</span>
+              </div>
+
+              <div class="yt-meta">
+                <div class="yt-avatar" aria-hidden="true">
+                  <img src="assets/logo.jpg" alt="" />
+                </div>
+
+                <div class="yt-text">
+                  <div class="yt-title">Art Project 1</div>
+                  <div class="yt-sub muted">
+                    <span class="yt-channel">Nakul Sahu Art</span>
+                    <span class="yt-dot">•</span>
+                    <span class="yt-views">— views</span>
+                    <span class="yt-dot">•</span>
+                    <span class="yt-age">—</span>
+                  </div>
+                </div>
+
+                <div class="yt-more" aria-hidden="true">⋮</div>
+              </div>
+            </button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Viewer Modal (YouTube-like watch page) ===== -->
+  <dialog class="viewer" id="viewer">
+    <!-- header row inside modal -->
+    <div class="viewer-top">
+      <div class="viewer-title-wrap">
+        <div class="viewer-kicker muted">Now viewing</div>
+        <div class="viewer-title" id="vTitle">Project title</div>
+      </div>
+
+      <button class="viewer-close btn btn-soft" id="viewerClose" type="button" aria-label="Close">Close</button>
+    </div>
+
+    <!-- layout:
+      Desktop: left big video (60–75%), right details
+      Mobile: video full width, details below
+    -->
+    <div class="viewer-grid">
+      <!-- LEFT: big video -->
+      <section class="watch">
+        <div class="watch-frame">
+          <iframe
+            id="vIframe"
+            title="YouTube video player"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <!-- info under video like YouTube -->
+        <div class="watch-meta">
+          <div class="watch-h2" id="vHeading">Project title</div>
+
+          <div class="watch-sub muted">
+            <span id="vChannel">Nakul Sahu Art</span>
+            <span class="yt-dot">•</span>
+            <span id="vAge">—</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT: dropdown menus -->
+      <aside class="watch-side">
+        <details class="acc" name="proj-acc" open>
+          <summary>Introduction</summary>
+          <div class="acc-body" id="vintroduction">—</div>
+        </details>
+
+        <details class="acc" name="proj-acc">
+          <summary>Apparatus / Materials</summary>
+          <div class="acc-body" id="vApparatus">—</div>
+        </details>
+
+        <details class="acc" name="proj-acc">
+          <summary>Procedure / Steps</summary>
+          <div class="acc-body" id="vProcedure">—</div>
+        </details>
+
+        <details class="acc" name="proj-acc" id="vCodeWrap">
+          <summary>Arduino Code (only for Arduino)</summary>
+          <pre class="code" id="vCode">—</pre>
+        </details>
+
+        <details class="acc" name="proj-acc" id="vCircuitWrap">
+          <summary>Circuit (only for Arduino)</summary>
+          <div class="acc-body" id="vCircuit">—</div>
+        </details>
+
+        <details class="acc" name="proj-acc">
+          <summary>Evaluation / Notes</summary>
+          <div class="acc-body" id="vEvaluation">—</div>
+        </details>
+
+        <details class="acc" name="proj-acc" id="vReferralWrap">
+          <summary>Buy Materials / Referral Links</summary>
+          <div class="acc-body" id="vReferralLinks">—</div>
+        </details>
+      </aside>
+    </div>
+  </dialog>
+
+  <!-- Footer (same as home) -->
+<footer class="footer">
+  <div class="container footer-grid footer-grid-2">
+    <div>
+      <div class="footer-title">Nakul Sahu Art</div>
+      <p class="muted">Arduino • DIY • Art tutorials with simple explanations.</p>
+    </div>
+
+    <div>
+      <div class="footer-title">Socials</div>
+
+      <a class="social-link" href="https://www.youtube.com/@nakulsahuart" target="_blank" rel="noopener noreferrer">
+        <img class="social-ico" src="/assets/YT.png" alt="YouTube" />
+        Youtube
+      </a>
+
+      <a class="social-link" href="https://www.instagram.com/nakulsahu_art?igsh=MTBwaGRqYTYxejk5" target="_blank" rel="noopener noreferrer">
+        <img class="social-ico" src="/assets/insta.png" alt="Instagram" />
+        Instagram
+      </a>
+
+      <a class="social-link" href="https://in.pinterest.com/NakulSahuArt/?invite_code=f034b95fae414d06bf4280122914184b&sender=761530755649345078" target="_blank" rel="noopener noreferrer">
+        <img class="social-ico" src="/assets/pin.png" alt="Pinterest" />
+        Pinterest
+      </a>
+
+      <a class="social-link" href="https://www.facebook.com/people/Nakul-Sahu-Art/61554745845071/?mibextid=AEUHqQ" target="_blank" rel="noopener noreferrer">
+        <img class="social-ico" src="/assets/facebook.png" alt="Facebook" />
+        Facebook
+      </a>
+
+      <a class="social-link" href="https://www.youtube.com/@Craftswithnakulsahu" target="_blank" rel="noopener noreferrer">
+        <img class="social-ico" src="/assets/YT.png" alt="YouTube" />
+        Second Channel
+      </a>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">© 2025 Nakul Sahu Art • Made with ❤️ in India 🇮🇳</div>
+</footer>
+
+  <!-- theme + nav -->
+  <script src="home.js"></script>
+  <!-- page logic (load JSON, filter, open viewer) -->
+  <script src="Catagories.js"></script>
+</body>
+</html>

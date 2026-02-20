@@ -1,0 +1,1294 @@
+[
+  {
+    "id": "chem001",
+    "category": "Chemistry",
+    "title": "Acid rain working model",
+    "thumb": "assets/chem/chem001.png",
+    "duration": "8:43",
+    "channel": "Nakul Sahu Art",
+    "video": "https://www.youtube.com/embed/R_J1twu_YIw?si=DDyz0aFn0jlln2v0",
+
+    "introduction": ["This project is a working model demonstrating the process of acid rain. Acid rain, a form of precipitation with elevated acidity levels, is primarily caused by sulfur dioxide (SO₂) and nitrogen oxides (NOₓ) emissions from industrial activities and vehicle exhaust. When these pollutants react with water, oxygen, and other chemicals in the atmosphere, they form sulfuric and nitric acids. These acids then fall to Earth in various forms of precipitation like rain, snow, and fog, or as dry deposits. This model uses a simple system to simulate the water cycle and the formation of acid rain. A water pump circulates water through a transparent tube, representing the evaporation and condensation of water. Fairy lights within a cotton 'cloud' visually represent the condensation process. The 'acid rain' is then simulated as water falls from the cloud onto a landscape with miniature trees. Red light on the factory chimneys is used to visually represent the emission of pollutants like sulfur dioxide (SO₂) and nitrogen dioxide (NO₂)."
+    ],
+    "apparatus": [
+    "Plywood", 
+    "Fairy String Multicolor Lights",
+    "Plastic box",
+    "Toy car's",
+    "Masking/Paper Tape",
+    "Acrylic Colours",
+    "Switch",
+    "Mini Water Pump DIY Kit",
+    "Transparent PVC Tube",
+    "Corrugated Cardboard Sheets",
+    "Chart Paper",
+    "Fevicol",
+    "Soldering Iron Kit",
+    "HOT MELT Glue Gun",
+    "Mobile",
+    "Tripod Stand Holder for Mobile",
+    "Ring Light with Tripod Stand ",
+    "Microphone"
+    ],
+
+    "procedure":"Follow the Video All steps mentioned",
+
+    "code": "",
+    "circuit": "",
+    "evaluation": [
+      "The project effectively demonstrates the core concepts of acid rain formation. The visual representation of the water cycle and the use of colored lights to simulate pollutants are engaging and educational. The model clearly shows the potential impact of acid rain on the environment through the inclusion of miniature trees and the 'trees killed by acid rain' sign.",
+      "However, it is important to note that this is a simplified model. The chemical reactions that occur in the atmosphere to form acid rain are not fully replicated. The use of red light to represent pollutants is a visual aid and does not accurately depict the invisible nature of these gases.",
+      "Overall, this project provides a clear and accessible introduction to the topic of acid rain and its environmental effects. It effectively uses simple materials and visual aids to explain a complex environmental issue."
+    ]
+  },
+
+
+  {
+    "id": "chem002",
+    "category": "chemistry",
+    "title": "Periodic table model",
+    "thumb": "assets/chem/chem002.png",
+    "duration": "12:38",
+    "channel": "Nakul Sahu Art",
+    "video": "https://www.youtube.com/embed/Aq5su4neAv8",
+
+    "introduction": "Welcome to a unique exploration of the elements where you will build a 3D Periodic Table working model crafted entirely from sustainable materials like wooden sticks, chart paper, and waste cardboard boxes. This mesmerizing structure features individual rotating blocks for each element, designed to act as mini powerhouses of information that reveal specific details on four distinct sides: the first side displays elemental basics like symbol and atomic mass, the second reveals the electronic configuration, the third showcases practical utility in everyday life, and the fourth outlines key atomic properties such as ionization energy and electron affinity, making this a brilliant fusion of science, art, and eco-friendliness.",
+    "apparatus": [
+      "Waste cardboard (AC or TV boxes)",
+      "Wooden sticks",
+      "Chart paper",
+      "Hot glue gun",
+      "Fevicol (adhesive)",
+      "Black sketch pen",
+      "Black marker pen"
+    ],
+    "procedure": "Follow the Video All steps mentioned",
+    "code": "",
+    "circuit": "",
+    "evaluation": "Evaluate the project by ensuring that every rotating block spins smoothly on its axis to reveal all four sides without obstruction and that the information inscribed—ranging from atomic mass to electronic configuration—is scientifically accurate and clearly legible from a distance. Verify the structural integrity of the main frame to ensure it can support the weight of all element blocks, and assess the overall aesthetic to confirm that the waste materials have been effectively transformed into an artistic, educational display that highlights the creative potential of sustainability in science projects."
+  },
+
+
+  
+  {
+    "id": "chem003",
+    "category": "chemistry",
+    "title": "Distillation process working model",
+    "thumb": "assets/chem/chem003.png",
+    "duration": "09:51",
+    "channel": "Nakul Sahu Art",
+    "video": "https://www.youtube.com/embed/0S6d2MMt02o",
+
+    "introduction": "Dive into the fundamental principles of separation science with this working model of the Distillation process, designed to demonstrate how pure water can be extracted from an impure solution using simple materials. This project replicates a laboratory setup where colored water is heated in a glass flask using a spirit lamp, causing it to evaporate into steam while leaving impurities behind; the steam then travels through a copper tube coiled inside a plastic bottle acting as a condenser, where it cools down and reverts to liquid form, finally dripping into a collection jar as crystal-clear distilled water. This hands-on experiment effectively visualizes the cycle of evaporation and condensation, making it an excellent educational tool for understanding water purification and phase changes.",
+    "apparatus": [
+      "Copper tube",
+      "Flask (50 ml)",
+      "Empty transparent bottle (for condenser)",
+      "Spirit Lamp",
+      "Transparent pipe",
+      "Araldite STANDARD 9g (epoxy adhesive)",
+      "Water",
+      "Food colour",
+      "Glass jar/cup",
+      "Plywood / plywood planks",
+      "Masking tape",
+      "Transparent tape"
+    ],
+    "procedure":"Follow the Video All steps mentioned",
+    "code": "",
+    "circuit": "",
+    "evaluation": "Evaluate the success of this distillation model by observing the clarity of the water collected in the final jar; it should be completely colorless and free from the food dye present in the boiling flask, proving that effective separation has occurred. You should also check the airtightness of all connections sealed with Araldite to ensure no steam escapes before reaching the condenser, verify that the copper tube provides sufficient surface area for cooling within the water-filled plastic bottle, and assess the overall stability of the plywood stand setup while strictly adhering to safety protocols for handling open flames and hot glassware."
+  },
+  {
+    "id": "math001",
+    "category": "math",
+    "title": "Trigonometry Application working model",
+    "thumb": "assets/Maths/math001.png",
+    "duration": "08:16",
+    "channel": "Nakul Sahu Art",
+    "video": "https://www.youtube.com/embed/HAL2vMQnCDs",
+
+    "introduction": "This working model demonstrates the practical application of trigonometry by explaining the concept of angle of elevation using a helicopter scenario. A laser beam represents the line of sight from an observer on the ground to a helicopter flying at a height. The angle between the ground (base) and the laser beam is measured using a protractor. By applying the trigonometric ratio tan θ = Height / Base, the height of the helicopter can be calculated, making this model highly effective for visualizing real-life use of trigonometry for class 9 and 10 students.",
+
+    "apparatus": [
+      "Cardboard",
+      "Bamboo sticks",
+      "Hot glue gun",
+      "GI wire",
+      "Laser kit",
+      "Paper / chart paper",
+      "Masking tape",
+      "Scale",
+      "Protractor",
+      "Thermocol / plywood base"
+    ],
+
+    "procedure":"Follow the Video All steps mentioned",
+
+    "code": "",
+    "circuit": "",
+
+    "evaluation": "The model is considered successful if the laser beam accurately forms the angle of elevation and the height of the helicopter can be calculated correctly using the trigonometric ratio tan θ. The structure should be stable, the angle markings clear, and the concept visually understandable. This model effectively proves how trigonometry is applied in real-life height and distance problems."
+  },
+
+  {
+	  "id": "math002",
+	  "category": "math",
+	  "title": "Even Odd Prime Number Detector with LED display model",
+	  "thumb": "assets/Maths/math002.png",
+	  "duration": "16:32",
+	  "channel": "Nakul Sahu Art",
+	  "video": "https://www.youtube.com/embed/uRQCHrsvwR4",
+
+	  "introduction": "This working model demonstrates the classification of numbers into Even, Odd, and Prime categories using a push-button based LED indication system. Each numbered button represents an input number, and when pressed, the corresponding LED lights up to indicate whether the selected number is even, odd, or prime. The model visually explains basic number theory concepts such as divisibility by 2 and the definition of prime numbers, making it an effective teaching aid for mathematics learning at school level.",
+
+	  "apparatus": [
+		  "Empty box",
+		  "Push switch with cap",
+		  "LED lights",
+		  "Diode 1N5819",
+		  "Chart paper",
+		  "Fevicol",
+		  "Hot glue gun",
+		  "Electrical wires",
+		  "Soldering iron kit",
+		  "Cardboard",
+		  "Marking pen",
+		  "Masking tape",
+		  "Main power switch",
+		  "9V battery with connector"
+	  ],
+
+	  "code": "",
+
+	  "circuit": "",
+      "procedure": "Please follow the steps given in video for full procedure ",
+	  "evaluation": "The model works correctly if pressing a number button activates only the LED corresponding to its category—Even, Odd, or Prime. Even numbers should trigger the even LED, odd numbers the odd LED, and prime numbers the prime LED. The wiring should be properly insulated, the switches responsive, and the LED indicators clearly visible. This confirms the correct logical classification of numbers using a simple electrical circuit."
+  },
+  {
+      "id": "maths003",
+      "category": "math",
+      "title": "Properties of circle ",
+      "thumb": "assets/maths/math003.png",
+      "duration": "07:06",
+      "channel": "Nakul Sahu Art",
+      "video": "https://www.youtube.com/embed/2FEY2uKbcqs",
+      "introduction": "This working model demonstrates the important properties of a circle in a visual and interactive manner. Using LED indicators, the model explains concepts such as radius, diameter, chord, tangent, secant, and circumference. When different switches are pressed, corresponding LEDs glow to highlight each property on the circular diagram. This hands-on approach helps students clearly understand geometric relationships and enhances conceptual learning beyond textbook diagrams.",
+      "apparatus": [
+          "Cardboard",
+          "Chart paper",
+          "LED lights (3 mm)",
+          "Red LEDs – 32",
+          "Green LEDs – 20",
+          "Yellow LEDs – 28",
+          "Blue LEDs – 15",
+          "Multicolour LEDs (5 mm) – 2",
+          "Switch – 5",
+          "Ribbon wire",
+          "Soldering kit",
+          "Hot glue gun",
+          "Fevicol",
+          "Masking tape",
+          "Sketch pens"
+        ],
+      "procedure": "Please follow the steps given in video for full procedure ",
+      "code": "",
+      "circuit": "",
+      "evaluation": "The model is considered successful if each switch correctly lights up the LEDs corresponding to a specific property of the circle. Students should be able to identify and explain each property clearly using the illuminated diagram. This project effectively improves visual understanding, reinforces geometric concepts, and encourages interactive learning."
+    },
+  {
+    "id": "maths004",
+    "category": "math",
+    "title": "Types of Angles – Working Model",
+    "thumb": "assets/maths/math004.png",
+    "duration": "",
+    "channel": "Nakul Sahu Art",
+    "video": "https://www.youtube.com/embed/0uh04pXo574",
+    "introduction": "This working model demonstrates the different types of angles using a rotating mechanism and LED indication. By moving the arms of the angle, students can visually observe acute, right, obtuse, straight, reflex, and complete angles. The use of limit switches and LEDs helps identify each angle type clearly, making the learning process interactive and easy to understand. This model effectively connects theoretical geometry concepts with practical visualization.",
+    "apparatus": [
+      "Cardboard",
+      "Chart paper",
+      "Fevicol",
+      "LED lights",
+      "Roller limit switch",
+      "Resistor",
+      "Connecting wires",
+      "Masking tape",
+      "Ball bearing",
+      "Hot glue gun",
+      "GI wire",
+      "Cutter",
+      "Soldering kit",
+      "Printed images of angle types"
+    ],
+    "procedure": "Prepare a sturdy base using cardboard and chart paper. Fix a rotating arm at the center using a ball bearing to allow smooth angular movement. Mark different angle ranges on the chart paper and paste printed images for reference. Install limit switches at specific angle positions and connect LEDs with resistors using wires. Secure all components with hot glue and Fevicol, and complete soldering carefully to ensure proper electrical connections.",
+    "code": "",
+    "circuit": "LEDs are connected with resistors and activated through roller limit switches when the rotating arm reaches predefined angle positions.",
+    "evaluation": "The model is considered successful if each type of angle is correctly identified when the rotating arm moves and the corresponding LED glows. Students should be able to demonstrate and explain each angle confidently using the model. This project enhances conceptual clarity, improves spatial understanding, and supports interactive geometry learning."
+  },
+  {
+    "id": "math005",
+    "category": "math",
+    "title": "Real Number Flowchart – Working Model",
+    "thumb": "assets/maths/math005.png",
+    "duration": "",
+    "channel": "Nakul Sahu Art",
+    "video": "https://www.youtube.com/embed/_AdL9Nr5V-E",
+    "introduction": "This working model visually represents the classification of real numbers using a flowchart format. When switches are pressed, corresponding LEDs light up to indicate whether a number is natural, whole, integer, rational, or irrational. The model helps students understand number sets and their relationships interactively, reinforcing theoretical concepts with a hands-on approach.",
+    "apparatus": [
+      "Switch",
+      "LEDs (red, yellow, blue, green, white)",
+      "1k Resistors ",
+      "Ribbon wire (4-core, 2 meters)",
+      "9V battery with connector ",
+      "Soldering kit ",
+      "Cardboard",
+      "Masking tape "
+    ],
+    "procedure": "Prepare a cardboard base and draw the real number flowchart on it. Place switches at key points representing different number categories. Connect LEDs to each switch through 1k resistors using ribbon wires. Power the circuit with 9V batteries. Pressing each switch lights up LEDs corresponding to the selected category, visually showing the classification of real numbers.",
+    "code": "",
+    "circuit": "LEDs are connected in parallel with switches through resistors. Each switch represents a real number category and lights up corresponding LEDs.",
+    "evaluation": "The model is successful if pressing switches correctly illuminates the LEDs corresponding to each real number category. Students should be able to explain the flowchart and identify the hierarchy of real number sets. This model reinforces understanding of number types and encourages interactive learning."
+  },
+  {
+    "id": "math006",
+    "category": "math",
+    "title": "Maths Park – Working Model",
+    "thumb": "assets/maths/math006.png",
+    "duration": "",
+    "channel": "Nakul Sahu Art",
+    "video": "https://www.youtube.com/embed/TYqXQgGtZ1w",
+    "introduction": "This working model represents a ‘Maths Park’ where mathematical concepts are visualized through park-themed setups. Different zones in the park display formulas, shapes, and fun learning elements such as geometric trees, number pathways, and activity stations. The model encourages students to explore and interact with mathematics in a creative, real-world context, making abstract concepts more tangible and enjoyable.",
+    "apparatus": [
+      "Cardboard",
+      "Chart paper",
+      "Masking Tape",
+      "Acrylic colour",
+      "Wooden sticks",
+      "Glue/Hot glue gun",
+      "Artificial plant materials"
+    ],
+    "procedure": "Prepare the cardboard base and mark zones for different mathematical concepts. Use chart paper and wooden sticks to create pathways, structures, and display boards. Decorate the park using acrylic colours and artificial plants. Assemble all parts with glue and masking tape to complete the interactive Maths Park model.",
+    "code": "",
+    "circuit": "",
+    "evaluation": "The model is considered successful if it clearly represents different mathematical concepts in a park-like environment. Students should be able to explain each zone and the associated concept. This project enhances creativity, spatial understanding, and interactive learning in mathematics."
+  },
+  {
+      "id": "maths007",
+      "category": "math",
+      "title": "Maths working model Trigonometric Ratio and angle of elevation ",
+      "thumb": "assets/maths/math007.png",
+      "duration": "09:45",
+      "channel": "Nakul Sahu Art",
+      "video": "https://www.youtube.com/embed/TYqXQgGtZ1w",
+      "introduction": "This working model visually demonstrates trigonometric ratios (sine, cosine, tangent) and the concept of angle of elevation. Students can measure angles and observe corresponding ratios, helping them understand practical applications of trigonometry in real-life scenarios such as height measurement and slope calculation.",
+      "apparatus": [
+          "Cardbroad",
+          "scale",
+          "protector"
+      ],
+      "procedure": "Please follow the steps given in video for full procedure",
+      "code": "",
+      "circuit": "",
+      "evaluation": "The model is successful if students can accurately show angles of elevation and explain the associated trigonometric ratios. It reinforces understanding of right-angled triangles and helps connect theory with practical observation."
+    },
+  {
+      "id": "maths008",
+      "category": "math",
+      "title": "Pythagoras Theorem model",
+      "thumb": "assets/maths/math008.png",
+      "duration": "09:45",
+      "channel": "Nakul Sahu Art",
+      "video": "https://www.youtube.com/embed/qmMHBYZhiFw",
+      "introduction": "This working model demonstrates the Pythagoras Theorem by visually showing the relationship between the sides of a right-angled triangle. Students can observe how the square of the hypotenuse equals the sum of the squares of the other two sides, making the abstract concept easy to understand.",
+      "apparatus": [
+          "Cardbroad",
+          "Chart Papers",
+          "sketch pens ",
+          "scisor"
+      ],
+      "procedure": "Please follow the steps given in video for full procedure",
+      "code": "",
+      "circuit": "",
+      "evaluation": "The model is considered successful if students can identify the sides of a right-angled triangle and verify the theorem through the visual demonstration. It enhances comprehension of geometric relationships and strengthens practical understanding of the theorem."
+    },
+  {
+      "id": "maths009",
+      "category": "math",
+      "title": "Numbers & counting learning activities for toddlers ",
+      "thumb": "assets/maths/math009.png",
+      "duration": "09:45",
+      "channel": "Nakul Sahu Art",
+      "video": "https://www.youtube.com/embed/_Jh85qZnPn8",
+      "introduction": "These learning activities help toddlers recognize numbers and develop basic counting skills through interactive, hands-on play. Using visual aids, objects, and simple games, children learn to associate numbers with quantities and improve early numeracy skills.",
+      "apparatus": [
+          "Cardbroad",
+          "Chart Papers",
+          "sketch pens ",
+          "scisor"
+      ],
+      "procedure": "Please follow the steps given in video for full procedure",
+      "code": "",
+      "circuit": "",
+      "evaluation": "The activities are effective if toddlers can correctly identify numbers and count objects with guidance. They promote early cognitive development, numerical recognition, and an engaging introduction to mathematics."
+    },
+
+
+  {
+    "id": "phy001",
+    "category": "Physics",
+    "title": "Solar power irrigation system working model ",
+    "thumb": "assets/physics/phy001.png",
+    "duration": "08:24",
+    "channel": "Nakul Sahu Art",
+    "video": "https://www.youtube.com/embed/c_4Lm48ujXQ",
+
+    "introduction": "This educational tutorial demonstrates how to build a solar-powered irrigation system working model, designed specifically for high school students. The video guides learners step by step so they can easily understand the concept and create their own school science project. Through this model, students gain practical insight into renewable energy and its application in agriculture.",
+
+    "apparatus": [
+      "Cardboard",
+      "Solar Panel & Pump ",
+      "Nylon rop",
+      "Paper / chart paper",
+      "Masking tape",
+      "Empty jar",
+      "GI wire",
+      "M Seal "
+    ],
+
+    "procedure":"Follow the Video All steps mentioned",
+
+    "code": "",
+    "circuit": "",
+
+    "evaluation": "The solar-powered irrigation system model successfully demonstrates the use of renewable energy for agricultural applications. It is simple, cost-effective, and easy to understand, making it suitable for high school students. The project effectively enhances learning about solar energy, sustainability, and practical problem-solving, making it a useful and informative school science project."
+  },
+  {
+    "id": "phy002",
+    "category": "Physics",
+    "title": "Logic gate model  ",
+    "thumb": "assets/physics/phy002.png",
+    "duration": "07:36",
+    "channel": "Nakul Sahu Art",
+    "video": "https://www.youtube.com/embed/kajfko-1WRE",
+
+    "introduction": "The logic gates working model made using cardboard, switches, resistors, a 9V battery, diode (1N5817), masking tape, and Fevicol effectively demonstrates the basic operation of digital logic gates. The model clearly shows how different input combinations using switches produce corresponding outputs, helping students understand fundamental concepts of digital electronics.",
+
+    "apparatus": [
+      "Cardboard",
+      "Switch",
+      "Resistor",
+      "Battery-9v",
+      "Masking tape",
+      "Diode 1N5817",
+      "Fevicol "
+    ],
+
+    "procedure":"Follow the Video All steps are mentioned",
+
+    "code": "",
+    "circuit": "",
+
+    "evaluation": "The logic gates project effectively explains the working of basic logic gates using simple materials. It provides clear visualization of input–output relationships through switches, making abstract digital concepts easy to understand. The model is economical, durable, and suitable for school projects, successfully enhancing practical learning in digital electronics."
+  },
+  {
+    "id": "phy003",
+    "category": "Physics",
+    "title": "Nuclear Power plant model ",
+    "thumb": "assets/physics/phy003.png",
+    "duration": "12:09",
+    "channel": "Nakul Sahu Art",
+    "video": "https://www.youtube.com/embed/7Cu20yLIE50",
+
+    "introduction": "The nuclear power plant working model made using plywood, cardboard, chart paper, water level pipe, cotton, LED light, Fevicol, a DC motor (for steam turbine), GI wire, and hot glue effectively demonstrates the basic principle of nuclear power generation. The model clearly represents how heat energy is used to produce steam, rotate a turbine, and generate electricity. This project is visually informative, structurally stable, and suitable for school-level demonstrations. It helps students understand complex concepts such as steam generation, turbine operation, and energy conversion in a simplified and safe manner. Overall, the model serves as an effective educational tool for explaining nuclear power plant functioning.",
+
+    "apparatus": [
+      "Plywood (18x23 inch)",
+      "Cardboard ",
+      "Chart paper ",
+      "Water level pipe",
+      "Cotton",
+      "LED light",
+      "Favicol",
+      "Dc motor (for steem turbine)",
+      "GI wire",
+      "hot glue  "
+    ],
+
+    "procedure":"Follow the Video All steps are mentioned",
+
+    "code": "",
+    "circuit": "",
+
+    "evaluation": "The nuclear power plant working model successfully explains the process of electricity generation using thermal energy in a simplified and safe form. It clearly demonstrates steam production, turbine rotation, and power generation, making complex concepts easy to understand for students. The model is well-structured, educational, and suitable for school science projects, effectively enhancing conceptual learning and scientific awareness."
+  },
+  {
+    "id": "phy004",
+    "category": "Physics",
+    "title": "Space shuttle launching model without gears",
+    "thumb": "assets/physics/phy004.png",
+    "duration": "01:50",
+    "channel": "Nakul Sahu Art",
+    "video": "https://www.youtube.com/embed/MY9_mZNdp6Y",
+
+    "introduction": "This project demonstrates the launching of a space shuttle without using gears, based on simple mechanical and physical principles. The model explains how controlled force and motion can be used to simulate a shuttle launch in a simplified manner. It helps students understand the basic concept of space launch systems and motion while encouraging innovation through a simple, low-cost design suitable for school-level science projects.",
+
+    "apparatus": [
+      "DC gear motor",
+      "Cloth ribbon",
+      "2 way switch"
+    ],
+
+    "procedure":"Follow the Video All steps are mentioned",
+
+    "code": "",
+    "circuit": "",
+
+    "evaluation": "The space shuttle launching model without gears effectively demonstrates the basic principles of motion and force involved in a launch mechanism. The project is simple, innovative, and easy to understand, making it suitable for school-level learning. It successfully helps students visualize space launch concepts while promoting creativity and practical understanding of basic physics principles."
+  },
+  {
+    "id": "phy005",
+    "category": "Physics",
+    "title": "Water Level indicator",
+    "thumb": "assets/physics/phy005.png",
+    "duration": "09:08",
+    "channel": "Nakul Sahu Art",
+    "video": "https://www.youtube.com/embed/MnX36KHOw6Q",
+
+    "introduction": "This project is an educational tutorial on building a simple water level indicator model. It explains how to construct and operate a basic water level sensing system using common materials, helping students understand practical applications of sensors and circuits in everyday scenarios. This tutorial is intended to support school project work by making the learning process clear, accessible, and engaging for learners.",
+
+    "apparatus": [
+        "Cardboard",
+        "Transistor ,LED",
+        "switch",
+        "Resistor",
+        "Battery 9v",
+        "Soldering iron",
+        "Buzzer",
+        "Wire "
+    ],
+
+    "procedure":"Follow the Video All steps are mentioned",
+
+    "code": "",
+    "circuit": "",
+
+    "evaluation": "The water level indicator model effectively demonstrates how water levels can be monitored using simple electrical circuits. It is easy to build, cost-effective, and clearly shows the working principle of sensors and indicators. The project enhances students’ understanding of practical electronics applications, encourages hands-on learning, and is well-suited for school science exhibitions and classroom demonstrations."
+  },
+  {
+    "id": "phy006",
+    "category": "Physics",
+    "title": "Solar eclipse and Lunar eclipse working model",
+    "thumb": "assets/physics/phy006.png",
+    "duration": "09:07",
+    "channel": "Nakul Sahu Art",
+    "video": "https://www.youtube.com/embed/lFcFAQugEHs",
+
+    "introduction": "This project demonstrates a working model of a solar and lunar eclipse, designed to help students visualize how eclipses occur in space. The model shows the positions and movements of the Sun, Earth, and Moon, explaining the phenomena of both solar and lunar eclipses in a simplified and interactive way. It is an effective tool for understanding celestial mechanics and the alignment of heavenly bodies.",
+
+    "apparatus": [
+        "Plastic ball 6', 4' & 1' ",
+        "DC motor 3.5 RPM -2 qty ",
+        "Pinion gear/wheel (2.5” D) ",
+        "Bearing ( 8x22x7 mm)",
+        "Masking tape",
+        "9v battery",
+        "Coin cell ",
+        "Switch",
+        "Acrylic color (Red,blue,wight & light brown) ",
+        "Black chart paper",
+        "Fevicol",
+        "Favicol allfix ",
+        "Cotton",
+        "plywood pieces",
+        "Cutter",
+        "Soldering iron"
+    ],
+
+    "procedure":"Follow the Video All steps are mentioned",
+
+    "code": "",
+    "circuit": "",
+
+    "evaluation": "The solar and lunar eclipse model effectively illustrates the mechanics of eclipses, making abstract astronomical concepts easy to understand. It is simple, engaging, and visually clear, helping students grasp the alignment and motion of celestial bodies. The project encourages hands-on learning, enhances conceptual understanding, and is ideal for school science exhibitions and classroom demonstrations."
+  },
+  {
+    "id": "phy007",
+    "category": "Physics",
+    "title": "Windmill working model ",
+    "thumb": "assets/physics/phy007.png",
+    "duration": "04:20",
+    "channel": "Nakul Sahu Art",
+    "video": "https://www.youtube.com/embed/4UsAHmpb2Nk",
+
+    "introduction": "This project demonstrates a working model of a windmill, designed to show how wind energy can be converted into mechanical or electrical energy. The model illustrates the basic principles of wind power, including how blades rotate in response to wind and how this motion can drive a generator or perform mechanical work. It is a simple and effective way for students to learn about renewable energy and sustainable technology.",
+
+    "apparatus": [
+        "Cardboard",
+        "DC moter",
+        "Wire",
+        "Switch",
+        "LED"
+    ],
+
+    "procedure":"Follow the Video All steps are mentioned",
+
+    "code": "",
+    "circuit": "",
+
+    "evaluation": "The windmill project effectively demonstrates the conversion of wind energy into useful mechanical or electrical energy. It is easy to construct, visually engaging, and helps students understand the principles of renewable energy and sustainable engineering. The model encourages hands-on learning, creativity, and practical understanding of clean energy applications, making it ideal for school science projects and exhibitions."
+  },
+  {
+    "id": "phy008",
+    "category": "Physics",
+    "title": "Space shuttle launching working model Step by step",
+    "thumb": "assets/physics/phy008.png",
+    "duration": "10:38",
+    "channel": "Nakul Sahu Art",
+    "video": "https://www.youtube.com/embed/M2xtEMCFlFc?list=PLLfgq-p4b96u5pVEtlKchNHnNNAOVsrgs&index=13",
+
+    "introduction": "The model simulates the vertical movement of a shuttle during launch, with LED lights indicating operational stages. It provides a hands-on understanding of mechanical motion, gear systems, and basic electronics, helping students visualize how shuttle launches occur in real life. The project is suitable for school science exhibitions and practical learning.",
+
+    "apparatus": [
+        "DC motor 12 v (3.5 RPM)",
+        "Rack and Pinion Gear",
+        "Rack and Pinion Gear (Alternate) ",
+        "Telescopic drawer channel (slider)",
+        "2 way switch",
+        "LED lights ",
+        "Empty bottle",
+        "Fevicol",
+        "Screw",
+        "Chart Paper",
+        "GI wire",
+        "Wire",
+        "Cardboard"
+    ],
+
+    "procedure":"Follow the Video All steps are mentioned",
+
+    "code": "",
+    "circuit": "",
+
+    "evaluation": "The space shuttle launching model effectively illustrates the mechanics of a shuttle launch, including vertical motion, gear interaction, and electrical control using switches and LEDs. It is well-constructed, engaging, and educational, making abstract aerospace concepts accessible to students. The project encourages practical learning, enhances understanding of mechanical and electrical principles, and promotes creativity in designing functional science models"
+  },
+  {
+    "id": "phy009",
+    "category": "Physics",
+    "title": "Hydroelectric Dam working model ",
+    "thumb": "assets/physics/phy009.png",
+    "duration": "10:13",
+    "channel": "Nakul Sahu Art",
+    "video": "https://www.youtube.com/embed/fOvkbjF-Usk",
+
+    "introduction": "The model illustrates how the potential energy of water is converted into mechanical energy to rotate the turbine (DC motor) and generate electricity, lighting up LEDs. It provides students with a hands-on understanding of renewable energy generation and the basic working of hydroelectric power plants, making abstract concepts easier to visualize.",
+
+    "apparatus": [
+        "Plywood",
+    "Empty can",
+    "Water tap ",
+    "Wooden Ice Cream Sticks",
+    "Barbeque Grill Wooden Stick",
+    "LED lights",
+    "Wire",
+    "Switch",
+    "Favicol",
+    "Chart paper",
+    "Fevicryl  Acrylic Colours",
+    "Hot glue gun",
+    "Dc motor"
+
+    ],
+
+    "procedure":"Follow the Video All steps are mentioned",
+
+    "code": "",
+    "circuit": "",
+
+    "evaluation": "The hydroelectric dam model effectively demonstrates the conversion of water’s potential energy into electrical energy in a simple, safe, and visually engaging manner. It is easy to construct with low-cost materials and clearly shows the working of turbines, generators, and electrical circuits. The project enhances students’ understanding of renewable energy, promotes hands-on learning, and is ideal for science exhibitions and classroom demonstrations"
+  },
+  {"id": "phy010",
+      "category": "Physics",
+      "title": "Renewable Energy model",
+      "thumb": "assets/physics/phy010.png",
+      "duration": "05:46",
+      "channel": "Nakul Sahu Art",
+      "video": "https://www.youtube.com/embed/EhDjkRqxNFQ?list=PLLfgq-p4b96u5pVEtlKchNHnNNAOVsrgs&index=30",
+
+      "introduction": "The model illustrates how renewable energy sources can be converted into usable electrical energy to power small devices. It provides students with a hands-on understanding of sustainable energy concepts and basic electrical circuits, making abstract ideas about renewable energy easy to visualize and learn.",
+
+      "apparatus": [
+          "Plywood (13×23 inch)",
+          "Cardboard",
+          "L shape BO motor 150 RPM",
+          "Mini dc motor 3-6v",
+          "Switch",
+          "Wire",
+          "9v battery",
+          "ZAA battery & box",
+          "Chart paper",
+          "Acrylic/water colour",
+          "Brush",
+          "Fevicol",
+          "Hot glue gun",
+          "White pencil/pen",
+          "Cutter",
+          "Masking tape"
+      ],
+
+      "procedure":"Follow the Video All steps are mentioned",
+
+      "code": "",
+      "circuit": "",
+
+      "evaluation": "The renewable energy model effectively demonstrates the generation and use of clean energy in a simple, safe, and engaging manner. It is easy to construct with readily available materials and clearly shows the conversion of mechanical or natural energy into electricity. The project enhances students’ practical understanding of sustainable energy, promotes hands-on experimentation, and is ideal for school science exhibitions and classroom demonstrations."
+    },
+  { "id": "phy011",
+      "category": "Physics",
+      "title": "Renewable energy - solar power ",
+      "thumb": "assets/physics/phy011.png",
+      "duration": "01:30",
+      "channel": "Nakul Sahu Art",
+      "video": "https://www.youtube.com/embed/LLIDQZH_8go?list=PLLfgq-p4b96u5pVEtlKchNHnNNAOVsrgs&index=35",
+
+      "introduction": "This project demonstrates a renewable energy working model that converts natural energy sources into usable electrical energy. The model helps students understand how mechanical or natural energy (like wind, water, or solar) can be transformed into electricity to power small devices. It provides a hands-on approach to learning about sustainable energy, energy conversion, and basic electrical circuits. Students can visually explore concepts like energy flow, conservation, and real-world applications of renewable energy.",
+
+      "apparatus": [
+          "mini solar panel ",
+          "hot glue",
+          "Chart Paper",
+          "LED",
+          "Wire",
+          "Cardboard"
+      ],
+
+      "procedure":"Follow the Video All steps are mentioned",
+
+      "code": "",
+      "circuit": "",
+
+      "evaluation": "The model effectively demonstrates the principles of renewable energy generation in a simple, safe, and engaging way. It is easy to construct with readily available materials and clearly shows the conversion of mechanical or natural energy into electrical energy. The project promotes hands-on learning, helping students understand abstract concepts such as energy transformation and sustainability. Ideal for classroom demonstrations, science exhibitions, or interactive learning sessions, this project strengthens practical understanding and fosters curiosity about clean energy technologies."
+    },
+  {
+    "id": "phy012",
+    "category": "Physics",
+    "title": "Solar System Working Model",
+    "thumb": "assets/physics/phy012.png",
+    "duration": "8:26",
+    "channel": "Nakul Sahu Art",
+    "video": "https://www.youtube.com/embed/8eVo4_Hl61A",
+    "introduction": "This project presents a detailed working model of the Solar System, designed to visually and practically demonstrate the mechanics of planetary motion. Each planet is represented by a carefully scaled thermocol sphere mounted on rotating shafts, showing how planets revolve around the Sun while simultaneously rotating on their own axes. Through this hands-on model, students can understand key astronomy concepts such as orbital periods, the tilt of planetary axes, and the relationship between the size of a planet and its rotational speed. The model also helps illustrate the relative positions and distances of planets, making abstract celestial phenomena tangible. By observing the synchronized motion of the planets, learners gain insight into how the Sun’s gravitational force governs planetary motion, providing an interactive and engaging way to grasp fundamental principles of physics and astronomy.",
+    "apparatus": [
+      "Thermocol spheres (for planets)",
+      "Wooden/Plastic base",
+      "DC motor(s)",
+      "Rotating shafts and gears",
+      "Paints and brushes",
+      "Glue and fevicol",
+      "Wires and power source",
+      "Supporting rods/Sticks",
+      "Markers for labels"
+    ],
+    "procedure": "Assemble the base and install rotating shafts driven by DC motor(s). Mount thermocol planets at scaled distances and sizes, paint them appropriately, and connect the motor to a power source so that all planets rotate around the Sun. Ensure secure attachment and smooth rotation.",
+    "code": "",
+    "circuit": "",
+    "evaluation": "The Solar System working model is highly effective as an educational and demonstrative tool. It clearly illustrates the rotation of planets on their axes and their revolution around the Sun, making complex astronomical concepts easy to visualize. The model promotes hands-on learning, encouraging students to explore the mechanics of celestial motion and understand the laws of planetary dynamics. Its design, which includes motor-driven rotations and accurately positioned planetary spheres, helps students appreciate the scale and timing of planetary orbits. Additionally, the project fosters critical thinking and observation skills, as learners can compare the motion of different planets and understand the causes of day/night and seasonal changes. Ideal for classroom demonstrations, science fairs, and exhibition projects, this model not only strengthens theoretical knowledge but also inspires curiosity and a deeper interest in astronomy and physics. Its clarity, interactivity, and scientific accuracy make it a valuable tool for both teachers and students."
+  },
+  {
+    "id": "phy013",
+    "category": "Physics",
+    "title": "Geostationary Orbit Satellite Model",
+    "thumb": "assets/physics/phy013.png",
+    "duration": "7:16",
+    "channel": "Nakul Sahu Art",
+    "video": "https://www.youtube.com/embed/OScp8vHCc14?si=969T-lHZbEra9Lex",
+    "introduction": "This project demonstrates a working model of a geostationary satellite. It visually explains how these satellites revolve at the same speed as Earth's rotation, appearing fixed above a specific point on the equator. The model illustrates the concept of relative motion and orbital mechanics, helping students understand applications like continuous communication and weather monitoring for a specific region.",
+    "apparatus": [
+      "DC motor (3-9v)",
+      "Plastic ball (for Earth)",
+      "Masking tape",
+      "Acrylic / Water colors",
+      "Wire and Switch",
+      "AAA Battery",
+      "Binding wire",
+      "Cardboard or Wooden Base",
+      "Hot glue gun / Fevicol",
+      "Cotton",
+      "Button cell"
+    ],
+    "procedure": "1. Paint the plastic ball to represent the Earth.\n2. Mount the DC motor securely onto the base.\n3. Attach the Earth model to the motor's shaft so it can rotate.\n4. Construct a small satellite model and attach it to the rotating shaft using binding wire, positioning it so it hovers directly above a specific point on the Earth's equator.\n5. Connect the motor to the battery and switch.\n6. Power on the model to observe the Earth and satellite rotating in unison, simulating a geostationary orbit.",
+    "evaluation": "The model effectively demonstrates the principle of geostationary orbits. By showing the satellite moving in exact synchronization with the Earth, students can intuitively grasp why these satellites appear stationary from the ground. This visual aid simplifies complex orbital concepts and highlights the importance of such satellites in global telecommunications."
+  },
+    {
+      "id": "phy014",
+      "category": "Physics",
+      "title": "Thermal Power Plant Working Model",
+      "thumb": "assets/physics/phy014.png",
+      "duration": "9:05",
+      "channel": "Nakul Sahu Art",
+      "video": "https://www.youtube.com/embed/NQhowcn-UoE",
+      "introduction": "This project presents a working model of a thermal power plant that demonstrates the conversion of heat energy into mechanical energy and then into electricity. The model simulates boilers, turbines, and generators, showing how fuel combustion produces heat, which drives turbines to generate electrical power. Students can observe energy transfer from one form to another, understand the role of turbines and generators, and explore key thermodynamics principles. The model provides a practical, visual method for learning complex energy generation concepts.",
+      "apparatus": [
+        "Mini boiler/heat source",
+        "Turbine fan/blades",
+        "DC motor as generator",
+        "Connecting rods and gears",
+        "Base board",
+        "Paints and brushes",
+        "Glue/Fevicol",
+        "Wires and power source"
+      ],
+      "procedure": "Assemble the base and position the boiler, turbine, and generator components. Connect the turbine to the motor and heat source. Activate the model to demonstrate conversion of heat energy into mechanical rotation and electrical output, ensuring smooth and safe operation.",
+      "evaluation": "The thermal power plant model clearly illustrates the principles of energy conversion from heat to electricity. It strengthens understanding of mechanical engineering and thermodynamics. Students can relate theoretical knowledge to real-world applications, analyze efficiency, and discuss energy losses. Ideal for science exhibitions and classrooms, it promotes curiosity about power generation and sustainable energy technologies."
+    },
+    {
+      "id": "phy015",
+      "category": "Physics",
+      "title": "Aditya L1 Solar Mission Model",
+      "thumb": "assets/physics/phy015.png",
+      "duration": "8:50",
+      "channel": "Nakul Sahu Art",
+      "video": "https://www.youtube.com/embed/7PG96IK-ynA",
+      "introduction": "This project is a working model of the Aditya L1 solar mission, illustrating how the satellite is positioned at the Lagrange Point L1 to continuously monitor the Sun. The model demonstrates the satellite’s orbit stability relative to Earth and the Sun, its orientation, and its role in collecting solar data for space weather prediction and scientific research. Students gain insight into advanced space missions, satellite engineering, and solar observation techniques through a tangible, interactive model.",
+      "apparatus": [
+        "Satellite model (thermocol/plastic)",
+        "Wooden base",
+        "Rotating support rods",
+        "Glue/Fevicol",
+        "Paints and brushes",
+        "LEDs for Sun representation",
+        "Wires and power source",
+        "Labels for Earth, Sun, and satellite"
+      ],
+      "procedure": "Construct the base with the Earth, Sun, and satellite positions. Mount the Aditya L1 satellite on a support rod that simulates orbit at Lagrange Point L1. Set up LEDs or markers to indicate solar observation. Demonstrate stability of the satellite relative to the Sun and Earth, ensuring visual clarity and smooth movement.",
+      "evaluation": "The Aditya L1 model effectively demonstrates satellite positioning at Lagrange Point L1 and its importance in solar observation. It helps students understand advanced orbital mechanics, the role of space missions, and scientific data collection. The interactive model fosters analytical thinking, enhances learning about satellite engineering, and is ideal for exhibitions and detailed classroom discussions."
+    },
+    {
+        "id": "phy016",
+        "category": "Physics",
+        "title": "Thermoelectric Generator",
+        "thumb": "assets/physics/phy016.png",
+        "duration": "08:12",
+        "channel": "Nakul Sahu Art",
+        "video": "https://www.youtube.com/embed/ly-a8Qe4Puo",
+        "introduction": "This project demonstrates a complete working model of a simple DC motor built from basic components like a battery, coil, magnet, and brushes. It visually explains how electrical energy is converted into mechanical rotation—showing the key principles of electromagnetism and Lorentz force. Through hands‑on assembly and operation, students will learn how current flowing through a coil creates a magnetic field that interacts with a permanent magnet, producing continuous rotation. This model bridges textbook theory and practical application, making motor principles accessible and engaging.",
+        "apparatus": [
+            "Battery (AA or 9V)",
+            "Copper wire",
+            "Permanent magnet",
+            "Paper clips or metal supports",
+            "Electrical tape",
+            "Switch"
+        ],
+        "procedure": "Construct the frame using supports for the coil, wrap the copper wire to form a loop, set up the magnet beneath the coil, connect the coil to the battery through the switch, and observe the motor action upon closing the switch.",
+        "code": "",
+        "circuit": "",
+        "evaluation": "The simple DC motor model effectively demonstrates how electromagnetism produces motion. Students can clearly observe motor rotation and correlate it with the flow of current and magnetic interactions. The project reinforces core concepts of physics such as magnetic fields, force on a current‑carrying conductor, and energy conversion. Its simplicity makes it ideal for classroom demonstrations and hands‑on learning, encouraging experimentation with different coil turns and battery voltages."
+    },
+    {
+        "id": "phy017",
+        "category": "Physics",
+        "title": " chandrayaan 3 lander and rover working model",
+        "thumb": "assets/physics/phy017.png",
+        "duration": "22:18",
+        "channel": "Nakul Sahu Art",
+        "video": "https://www.youtube.com/embed/BSXlMHjnrlE",
+        "introduction": "This project demonstrates the construction of a functional model of the Chandrayaan 3 lander and rover, designed to simulate lunar exploration. The model combines a remote-controlled rover and a lander structure, helping students visualize the real-life mechanics of space missions. Using cardboard, motors, gears, and switches, the rover is capable of moving across a surface to mimic the lunar terrain, while the lander provides a stable base for deployment. LEDs and decorative materials, like golden wallpaper and aluminium foil, simulate instruments and solar panels, making the model visually appealing and educational. This hands-on project introduces students to robotics, remote control mechanisms, basic electronics, motorized systems, and space science, offering an integrated learning experience in both engineering and astronomy.",
+        "apparatus": [
+            "Cardboard",
+            "4CH Remote Control Transmitter and Receiver Circuit (27/40 MHz)",
+            "Plastic Gear Set",
+            "DC BO Motor (Qty-3)",
+            "Flat Cylinder DC Motor",
+            "SP Project Kit (Fan Blade, DC Motor, 9V Battery, 2 LEDs, 1 m Wire, Battery Connector, Switch)",
+            "Li-ion Battery (Qty-2)",
+            "Wooden Sticks",
+            "Rocker Momentary Switch (Qty-3)",
+            "Rocker Button Switch (Qty-1)",
+            "Golden Curly Self Adhesive Wallpaper",
+            "DPDT Switch Box",
+            "Ribbon Cable",
+            "Hot Quick Melt Gun",
+            "Soldering Iron Kit",
+            "Aluminium Foil",
+            "Masking Tape",
+            "Chart Paper",
+            "Empty Pen",
+            "Black Thread"
+        ],
+        "procedure": "Wind the copper wire tightly around the iron core to form a strong solenoid, mount the assembly as the crane’s lifting head, connect the coil to the power source through a switch, and test lifting different metallic loads by toggling the current.",
+        "code": "",
+        "circuit": "",
+        "evaluation": "The model is considered successful if the rover moves smoothly in all directions according to the remote control commands, and the lander remains stable during operation. All electrical connections, including motors, LEDs, and switches, should function reliably. Gear alignment and mechanical components must allow uninterrupted movement of the rover wheels, while decorative elements should not hinder operation. The project enhances understanding of remote-controlled vehicles, gear-driven mechanisms, energy sources, and satellite deployment principles. It is ideal for school science exhibitions, classroom demonstrations, and interactive learning sessions, providing a tangible and engaging way to study lunar missions and space exploration technologies.."
+      },
+      {
+        "id": "phy018",
+        "category": "Physics",
+        "title": "Rover making using remote car",
+        "thumb": "assets/physics/phy018.png",
+        "duration": "07:58",
+        "channel": "Nakul Sahu Art",
+        "video": "https://www.youtube.com/embed/euX2J6Gvq0M",
+        "introduction": "This project demonstrates the construction of a model of the Chandrayaan 3 rover using an RC car and basic components such as a cardboard base, N20 gear motors, and wires. The model simulates the rover’s movement on the lunar surface, helping students understand the concepts of remote-controlled exploration vehicles. By integrating the RC car chassis with motorized wheels, the rover can move forward, backward, and turn, mimicking the real-life maneuvering of lunar rovers. The project also introduces learners to basic electronics, motor control, and gear-driven mechanisms, while providing hands-on experience in assembling and decorating a scientific model. Decorative elements like golden paper can be used to simulate the rover’s solar panels or instruments, enhancing both the educational and visual appeal. This project effectively combines engineering, physics, and space science, offering a tangible understanding of lunar exploration missions..",
+        "apparatus": [
+            "Cardboard",
+            "RC car",
+            "N20 gear motor",
+            "Golden paper",
+            "Hot glue",
+            "Soldering iron",
+            "GI wire"
+        ],
+        "procedure": "Assemble the launch tube and chamber, fit the nozzle and sealing system, position the rocket at the tube entrance, pressurize the chamber using the pump, and release the valve to launch the rocket while observing motion and thrust behavior.",
+        "code": "",
+        "circuit": "",
+        "evaluation": "The model is considered successful if the rover moves smoothly on the surface, demonstrating proper alignment of gears, motors, and wheels. Electrical connections should be secure, and the RC car’s controls must respond accurately to commands. The cardboard base should provide structural support without obstructing the wheels or motors. Attention to decorative details, such as solar panels or instruments, should not interfere with movement. This project strengthens students’ understanding of remote-controlled vehicles, gear and motor systems, and space mission modeling. It is suitable for classroom demonstrations, science fairs, or interactive learning sessions, effectively combining hands-on engineering with astronomy education."
+      },
+      {
+        "id": "phy019",
+        "category": "Physics",
+        "title": "Solar and Lunar Eclipse Working Model",
+        "thumb": "assets/physics/phy019.png",
+        "duration": "09:07",
+        "channel": "Nakul Sahu Art",
+        "video": "https://www.youtube.com/embed/4Bporjkc6wE",
+        "introduction": "This project demonstrates a working model of solar and lunar eclipses, designed to help students visualize how eclipses occur in space. The model uses small spheres to represent the Sun, Earth, and Moon, mounted on rotating shafts or supports to simulate their motion. By adjusting the relative positions, students can observe how the Moon blocks sunlight to create a solar eclipse or how the Earth’s shadow falls on the Moon to create a lunar eclipse. This hands-on model clarifies celestial alignment, orbital motion, and the mechanics behind eclipses, making complex astronomical concepts accessible and engaging.",
+        "apparatus": [
+          "Plastic or thermocol spheres (Sun, Earth, Moon)",
+          "DC motors (for rotation)",
+          "Rotating shafts and gears",
+          "Supporting rods",
+          "Cardboard or wooden base",
+          "Paints and brushes",
+          "Glue/Fevicol",
+          "Wires and power source",
+          "Black chart paper"
+        ],
+        "procedure": "Mount the Sun, Earth, and Moon on rotating shafts or supports. Set up DC motors to rotate the Earth around the Sun and the Moon around the Earth. Adjust distances and alignments to demonstrate both solar and lunar eclipses. Paint and label the spheres for clarity. Observe shadow formations and rotation to understand eclipse mechanics.",
+        "code": "",
+        "circuit": "",
+        "evaluation": "The solar and lunar eclipse model effectively illustrates the mechanics of eclipses in an interactive way. Students can visually grasp how celestial alignments produce eclipses, understand the difference between solar and lunar events, and explore the relationship between orbital motion and shadow formation. The model is simple yet accurate, engaging, and highly educational, ideal for classroom demonstrations, science exhibitions, and hands-on learning of astronomical phenomena."
+      },
+      {
+          "id": "phy020",
+          "category": "Physics",
+          "title": "Renewable Energy Conversion Model",
+          "thumb": "assets/physics/phy020.png",
+          "duration": "05:46",
+          "channel": "Nakul Sahu Art",
+          "video": "https://www.youtube.com/embed/D_te6uLi81o",
+          "introduction": "This project showcases a renewable energy conversion model that demonstrates how natural energy sources such as wind, water, or solar power can be transformed into usable electrical energy. By using basic mechanical and electrical components, the model shows how energy flows from one form to another in a clean and sustainable system. Learners can observe the mechanics of energy conversion, understand sustainable technology principles, and connect theoretical physics concepts with practical renewable applications.",
+          "apparatus": [
+            "Plywood (13×23 inch)",
+            "Cardboard",
+            "Mini DC motor 3–6 V",
+            "Switch",
+            "Wire",
+            "9 V battery",
+            "LEDs",
+            "Chart paper",
+            "Glue and tape"
+          ],
+          "procedure": "Follow the Video All steps are mentioned",
+          "code": "",
+          "circuit": "",
+          "evaluation": "The model effectively demonstrates the process of converting mechanical or natural energy into electricity in a simple, visual format. It reinforces students’ understanding of energy transformation and promotes inquiry into renewable energy solutions. The hands‑on nature encourages experimentation and critical thinking, making it suitable for classroom demonstrations and science exhibitions."
+        },
+        {
+          "id": "phy021",
+          "category": "Physics",
+          "title": "Solar System Model",
+          "thumb": "assets/physics/phy021.png",
+          "duration": "07:50",
+          "channel": "Nakul Sahu Art",
+          "video": "https://www.youtube.com/embed/b8IZVs_rXiY",
+          "introduction": "This project features an electromagnetic lifting model designed to demonstrate how electric current creates a magnetic field capable of attracting and lifting ferromagnetic materials. It visually illustrates the relationship between electric current, coil windings, and magnetic strength. By controlling the current through a coil wrapped around an iron core, students can observe how magnetism changes and influences the lifting capacity. This model bridges electromagnetism theory with practical, observable motion.",
+          "apparatus": [
+              "Gear Motor",
+              "GI Wire",
+              "Plastic Balls",
+              "Masking Tape",
+              "PVC Sheet",
+              "Hot Glue Gun",
+              "Black Chart Paper",
+              "White Acrylic Color",
+              "LED Bulb",
+              "Flex Kwik"
+          ],
+          "procedure": "Follow the Video All steps are mentioned",
+          "code": "",
+          "circuit": "",
+          "evaluation": "The electromagnetic lifting model clearly shows how electric current generates a magnetic field that can do useful work. It promotes understanding of electromagnetic induction, field control, and real‑world applications like industrial lifting. The model’s simplicity and effectiveness make it ideal for classroom use and hands‑on demonstrations of physics concepts."
+        },
+        {
+          "id": "phy022",
+          "category": "Physics",
+          "title": "Geothermal power plant model",
+          "thumb": "assets/physics/phy022.png",
+          "duration": "14:21",
+          "channel": "Nakul Sahu Art",
+          "video": "https://www.youtube.com/embed/Yr433Sd1UTk",
+          "introduction": "This project demonstrates a working model of a geothermal power plant, designed to help students understand how geothermal energy is converted into electricity. Geothermal energy comes from the heat stored beneath the Earth’s surface, which can be harnessed to produce steam. In the model, a heat source simulates the Earth’s geothermal energy, producing steam that drives a turbine connected to a generator (represented by a small DC motor). The model visually explains the principles of energy conversion from thermal energy to mechanical energy and then to electrical energy. Students can observe how steam moves through pipes, rotates the turbine, and generates electricity to light up LEDs. This hands-on project makes abstract concepts such as heat transfer, energy conversion, and renewable energy production tangible and easy to understand for high school learners.",
+          "apparatus": [
+            "PVC pipe and launch chamber",
+            "Valve or nozzle",
+            "Air pump or syringe",
+            "Lightweight rocket body",
+            "Sealing materials",
+            "Base stand"
+          ],
+          "procedure": "Follow the Video All steps are mentioned",
+          "code": "",
+          "circuit": "",
+          "evaluation": "The geothermal power plant model is considered successful if it clearly demonstrates the conversion of geothermal heat into mechanical and electrical energy. The turbine should rotate smoothly when the heat source is applied, and the LEDs or small load should light up consistently to represent electricity generation. The model should also illustrate the flow of steam and the basic setup of a geothermal plant, including the boiler, turbine, and generator. Proper construction ensures stability, safe handling of the heat source, and durability of materials. By providing a visual and interactive representation of geothermal energy, this project enhances students’ understanding of renewable energy technologies, energy efficiency, and the environmental benefits of clean energy. It is ideal for classroom demonstrations, science fairs, and practical learning exercises in physics and environmental science."
+        },
+        {
+          "id": "phy023",
+          "category": "Physics",
+          "title": "Planets making from thermocol ",
+          "thumb": "assets/physics/phy023.png",
+          "duration": "08:20",
+          "channel": "Nakul Sahu Art",
+          "video": "https://www.youtube.com/embed/QmGtHBRFEAs",
+          "introduction": "This project demonstrates the creation of Thermocol balls to represent planets in the Solar System, providing a hands-on method to understand planetary sizes, rotations, and relative distances from the Sun. Each Thermocol ball is carefully sized and painted to mimic real planetary features, such as color, rings, or surface patterns. Students can assemble these balls on a base using rods or wires to simulate planetary orbits, creating a 3D working model that visualizes the Solar System. This activity allows learners to explore fundamental concepts in astronomy, including planet classification, orbital motion, rotation on axes, and the relationship between planetary size and distance from the Sun. By constructing and observing this model, students gain both a visual and tactile understanding of the Solar System, making abstract celestial mechanics tangible and engaging.",
+          "apparatus": [
+            "Thermocol",
+            "Cutter",
+            "Arcylic colors"
+          ],
+          "procedure": "Follow the Video All steps are mentioned",
+          "code": "",
+          "circuit": "",
+          "evaluation": "The Thermocol balls Solar System project is successful if it effectively conveys the relative sizes, colors, and orbital arrangement of planets. The model should demonstrate smooth rotation of planets around the Sun, helping students understand orbital dynamics and the alignment of celestial bodies. Proper painting and labeling ensure easy identification of each planet, enhancing learning outcomes. The project encourages precision in measurement and assembly, fostering hands-on skills and attention to detail. It also promotes scientific curiosity, enabling students to visualize astronomical concepts such as day/night cycles, axial tilt, and orbital periods. Ideal for classroom demonstrations, science fairs, and interactive learning, this project strengthens conceptual understanding and makes astronomy both accessible and engaging."
+        },
+        {
+          "id": "phy024",
+          "category": "Physics",
+          "title": "Periscope Science Project",
+          "thumb": "assets/physics/phy024.png",
+          "duration": "07:00",
+          "channel": "Nakul Sahu Art",
+          "video": "https://www.youtube.com/embed/eWz4gcq5MS8",
+          "introduction": "This project presents a working periscope model that demonstrates the principle of light reflection and line‑of‑sight extension used in optical instruments. A periscope uses a pair of mirrors positioned at 45‑degree angles inside a tube to redirect light from one end to the other, allowing the observer to see over or around obstacles. By constructing the periscope and observing how light travels in straight lines and reflects predictably at mirror surfaces, students gain a hands‑on understanding of geometric optics, reflection laws, and how simple optical devices function. This model connects classroom theory with a tangible application often used in submarines, vehicles, and inspection tools, helping learners visualize how mirrors can change the direction of light and extend human vision in practical scenarios.",
+          "apparatus": [
+            "Cardboard",
+            "mirror",
+            "cutter"
+          ],
+          "procedure": "Follow the Video All steps are mentioned.",
+          "code": "",
+          "circuit": "",
+          "evaluation": "The periscope science project effectively demonstrates the fundamental behaviors of light reflection and optical pathways. It clearly shows how the angle and placement of mirrors determine the direction in which light travels, reinforcing the concept that the angle of incidence equals the angle of reflection. Because the model is simple yet precise, students can observe real changes in line of sight as they look through the periscope, enhancing conceptual understanding of geometric optics. The project also encourages careful measurement, alignment, and construction, fostering critical thinking and attention to detail. Suitable for classroom demonstrations and science fairs, this model bridges theoretical physics with practical observation, promoting curiosity about how optical instruments work in everyday technology.."
+        },
+        {
+            "id": "phy025",
+            "category": "Physics",
+            "title": " Solar/Lunar eclipse model ",
+            "thumb": "assets/physics/phy025.png",
+            "duration": "04:52",
+            "channel": "Nakul Sahu Art",
+            "video": "https://www.youtube.com/embed/G1IEOlvXGsY",
+            "introduction": "This project demonstrates the occurrence of solar and lunar eclipses using a simple working model. By representing the Sun, Earth, and Moon with spheres or balls, students can visualize how their relative positions cause eclipses. A solar eclipse occurs when the Moon comes between the Earth and the Sun, casting a shadow on the Earth, while a lunar eclipse happens when the Earth comes between the Sun and the Moon, blocking sunlight from reaching the Moon. This model helps learners understand the mechanics of celestial movements, shadows, and the alignment of astronomical bodies in an interactive way.",
+            "apparatus": [
+              "Long shaft gear motor 3-10 RPM",
+              "Plastic ball",
+              "Switch-2",
+              "9v battery-2",
+              "9v battery connector-2",
+              "LED-1",
+              "Glue/Hot glue",
+              "Chart paper",
+              "Cardboard",
+              "GI wire 18 gauge",
+              "Masking tape"
+            ],
+            "procedure": "Construct the bridge base and supports according to your chosen design (beam, truss, or arch). Reinforce connections with glue and tape. Place loads incrementally to observe deformation or failure points. Document how the design responds to increasing weight.",
+            "code": "",
+            "circuit": "",
+            "evaluation": "The model is considered successful if it accurately demonstrates both solar and lunar eclipses with clear shadows representing the umbra and penumbra. Students should be able to explain the differences between total, partial, and annular eclipses, as well as the role of relative positions and sizes of celestial bodies. This project strengthens understanding of astronomy concepts and provides a visual, hands-on learning experience."
+          },
+          {
+            "id": "phy026",
+            "category": "Physics",
+            "title": "Geostationary and polar orbit satellites revolving around earth",
+            "thumb": "assets/physics/phy026.png",
+            "duration": "11:15",
+            "channel": "Nakul Sahu Art",
+            "video": "https://www.youtube.com/embed/15p4AaKMOuA",
+            "introduction": "This working model demonstrates the motion of artificial satellites in geostationary and polar orbits around the Earth. The Earth is represented using a plastic ball, while rotating arms driven by gear motors simulate satellite movement. The geostationary satellite revolves in the equatorial plane at the same angular speed as Earth's rotation, appearing stationary relative to the Earth's surface. The polar orbit satellite moves over the Earth's poles, covering the entire surface over time. This model helps students understand satellite motion, orbital planes, and their real-world applications such as communication, weather monitoring, and Earth observation.",
+            "apparatus": [
+                "Plastic ball (Earth model)",
+                "GI wire 18 gauge",
+                "Gear motor 30 RPM (Qty-2)",
+                "9V battery (Qty-2)",
+                "Switch (Qty-2)",
+                "Connecting wires",
+                "Cardboard",
+                "Chart paper",
+                "Masking tape",
+                "Acrylic colours",
+                "Empty pen tube",
+                "Gear motor clamps",
+                "Hot glue"],
+            "procedure": "Connect the motor terminals to a battery through a switch. Insert the magnet near or around the motor to create a magnetic field. Observe the motor shaft rotation as current flows when the switch is closed.",
+            "code": "",
+            "circuit": "",
+            "evaluation": "The model effectively illustrates the difference between geostationary and polar orbits through clear mechanical motion and visual representation. The use of motors ensures continuous and smooth satellite rotation, making the orbital paths easy to observe. Students can clearly understand why geostationary satellites remain fixed over one region while polar satellites scan the entire Earth. Although the model simplifies real orbital physics by using mechanical rotation instead of gravitational forces, it serves as an excellent educational tool for demonstrating satellite concepts in classrooms and science exhibitions."
+
+          },
+          {
+            "id": "phy027",
+            "category": "Physics",
+            "title": "Wireless Water level indicator",
+            "thumb": "assets/physics/phy027.png",
+            "duration": "08:22",
+            "channel": "Nakul Sahu Art",
+            "video": "https://www.youtube.com/embed/aO77JfGTibQ",
+            "introduction": "The Wireless Water Level Indicator is an electronic project designed to monitor the water level in a tank without using physical wires between the tank and the indicator unit. The system works by using an RF transmitter and receiver module operating at 434 MHz. When the water reaches a certain level, signals are transmitted wirelessly from the transmitter circuit placed near the water source to the receiver circuit placed at a remote location. The receiver then activates LEDs to indicate the water level status. This project demonstrates the practical application of wireless communication, basic electronics, and embedded signaling systems, and helps reduce water wastage by providing timely alerts.",
+            "apparatus": [
+              "Conductive rails",
+              "Battery/power source",
+              "Wire",
+              "Projectile (conductive)",
+              "Switch"
+            ],
+            "procedure": "Set up two parallel conductive rails on a stable base. Connect the rails to the power source with a switch. Place the conductive projectile between the rails, and close the switch to allow current to flow and generate magnetic force, propelling the projectile forward.",
+            "code": "",
+            "circuit": "",
+            "evaluation": "The wireless water level indicator successfully demonstrates real-time water level monitoring using RF communication. The separation of transmitter and receiver units eliminates the need for long wiring, making the system safer, more reliable, and easier to install. The use of LEDs provides clear visual indication of water levels, making the model easy to understand and operate. Although the model uses a simplified circuit and short-range RF modules, it effectively explains the working principle of wireless monitoring systems. Overall, this project is highly suitable for school science exhibitions and helps students understand wireless technology, sensors, and water conservation concepts."
+          },
+          {
+            "id": "phy028",
+            "category": "Physics",
+            "title": "Water indicator easy ",
+            "thumb": "assets/physics/phy028.png",
+            "duration": "05:12",
+            "channel": "Nakul Sahu Art",
+            "video": "https://www.youtube.com/embed/ufvQaIDpbHo",
+            "introduction": "This project demonstrates a simple water level indicator system used to detect and indicate the level of water in a tank. The circuit uses basic electronic components such as a transistor, LED, and buzzer to provide visual and audible alerts when the water reaches a specific level. As water rises and completes the electrical path, the indicator activates, warning the user and helping to prevent water overflow. This model highlights the importance of water conservation and introduces students to practical applications of basic electronics.",
+            "apparatus": [
+              "Cardboard",
+              "Fevicol",
+              "Transistor",
+              "LED",
+              "Switch",
+              "Resistor",
+              "Connecting wires",
+              "9V battery",
+              "Soldering iron",
+              "Buzzer"
+            ],
+            "procedure": "Assemble the water rocket and launch chamber. Add water to the rocket body, pressurize the chamber using the air pump, and release the pressure to launch. Observe height and trajectory, and adjust variables to analyze performance.",
+            "code": "",
+            "circuit": "",
+            "evaluation": "The water level indicator model effectively shows how electronic circuits can be used to monitor water levels in storage tanks. The LED and buzzer provide clear and immediate alerts, making the system easy to understand and operate. The project is simple, cost-effective, and suitable for school-level science exhibitions. Although the model represents a basic implementation and does not include multiple level detection or automation, it successfully explains the working principle of water level monitoring systems and promotes awareness of water management."
+
+          },
+          {
+              "id": "phy029",
+              "category": "Physics",
+              "title": "Solar system ",
+              "thumb": "assets/physics/phy029.png",
+              "duration": "10:10",
+              "channel": "Nakul Sahu Art",
+              "video": "https://www.youtube.com/embed/9aZ78GKm3c8",
+              "introduction": "This solar system model visually represents the arrangement of planets orbiting around the Sun. The Sun is placed at the center, while the planets are positioned in their respective orbits using a simple structural framework. Lights are used to enhance the visual appeal and help differentiate celestial bodies. The model helps students understand the relative positions, order, and basic structure of the solar system, making abstract astronomical concepts easier to grasp through hands-on learning.",
+              "apparatus": [
+                  "Cardboard",
+                  "Chart paper",
+                  "Masking tape",
+                  "Glue / hot glue gun",
+                  "Fairy lights",
+                  "LED",
+                  "9V battery",
+                  "Battery connector",
+                  "Switch",
+                  "GI wire",
+                  "Paper cutter knife",
+              "Glitter sheet"],
+              "procedure": "Set up the inclined plane at various angles, place the block on the surface, and release. Measure time and distance traveled for each setup. Change surface materials to observe frictional effects and record results.",
+              "code": "",
+              "circuit": "",
+              "evaluation": "The solar system model effectively demonstrates the basic structure and organization of planets around the Sun. The use of lights and color enhances clarity and engagement, making the model attractive for display during science exhibitions. Students can easily identify planetary order and orbital paths. Although the model does not represent exact scale or orbital speeds, it successfully fulfills its educational purpose by providing a clear and interactive visualization of the solar system."
+          },
+          
+          
+          
+          
+          
+          {
+            "id": "arduino001",
+            "category": "arduino",
+            "title": "RC Car with Arduino Uno – Obstacle Avoiding Robot",
+            "thumb": "assets/arduino/ard001.png",
+            "duration": "03:50",
+            "channel": "YouTube",
+            "video": "https://www.youtube.com/embed/hbMhZm-XfxU",
+            "introduction": "This Arduino‑based RC car project incorporates obstacle avoidance using an ultrasonic sensor and motor driver. The robot car detects obstacles in real time and navigates around them by controlling four motors and servo movement. It combines practical robotics, sensing, and control logic to illustrate autonomous decision‑making in embedded systems. The ultrasonic sensor continuously scans for nearby objects, and the Arduino adjusts the motion of the car to avoid collisions, making it suitable for learning both remote control and basic autonomous navigation concepts. :contentReference[oaicite:0]{index=0}",
+            "apparatus": [
+              "4 Motors & Wheels – https://amzn.eu/d/4eCNhvs",
+              "Arduino Uno – https://amzn.to/3MFZ4PP",
+              "Servo Motor – https://amzn.to/3WgQLgI",
+              "Motor Driver – https://www.amazon.in/dp/B072RD44DR/r...",
+              "Ultrasonic Sensor – https://amzn.to/41ThUYj",
+              "2 Li‑ion Batteries – https://amzn.to/3WjhsRS",
+              "Jumper Wires – https://amzn.to/45cBrWl",
+              "Wooden plank",
+              "Hot glue"
+            ],
+            "procedure": "follow the steps given in video",
+            "code": "//ARDUINO OBSTACLE AVOIDING CAR//NakulsahuArt//\n// Before uploading the code you have to install the necessary library//\n//AFMotor Library https://learn.adafruit.com/adafruit-motor-shield/library-install //\n//NewPing Library https://github.com/livetronic/Arduino-NewPing// \n//Servo Library https://github.com/arduino-libraries/Servo.git //\n// To Install the libraries go to sketch >> Include Library >> Add .ZIP File >> Select the Downloaded ZIP files From the Above links //\n\n#include <AFMotor.h>  \n#include <NewPing.h>\n#include <Servo.h> \n\n#define TRIG_PIN A0 \n#define ECHO_PIN A1 \n#define MAX_DISTANCE 200 \n#define MAX_SPEED 190 // sets speed of DC  motors\n#define MAX_SPEED_OFFSET 20\n\nNewPing sonar(TRIG_PIN, ECHO_PIN, MAX_DISTANCE); \n\nAF_DCMotor motor1(1, MOTOR12_1KHZ); \nAF_DCMotor motor2(2, MOTOR12_1KHZ);\nAF_DCMotor motor3(3, MOTOR34_1KHZ);\nAF_DCMotor motor4(4, MOTOR34_1KHZ);\nServo myservo;   \n\nboolean goesForward=false;\nint distance = 100;\nint speedSet = 0;\n\nvoid setup() {\n\n  myservo.attach(10);  \n  myservo.write(115); \n  delay(2000);\n  distance = readPing();\n  delay(100);\n  distance = readPing();\n  delay(100);\n  distance = readPing();\n  delay(100);\n  distance = readPing();\n  delay(100);\n}\n\nvoid loop() {\n int distanceR = 0;\n int distanceL =  0;\n delay(40);\n \n if(distance<=15)\n {\n  moveStop();\n  delay(100);\n  moveBackward();\n  delay(300);\n  moveStop();\n  delay(200);\n  distanceR = lookRight();\n  delay(200);\n  distanceL = lookLeft();\n  delay(200);\n\n  if(distanceR>=distanceL)\n  {\n    turnRight();\n    moveStop();\n  }else\n  {\n    turnLeft();\n    moveStop();\n  }\n }else\n {\n  moveForward();\n }\n distance = readPing();\n}\n\nint lookRight()\n{\n    myservo.write(50); \n    delay(500);\n    int distance = readPing();\n    delay(100);\n    myservo.write(115); \n    return distance;\n}\n\nint lookLeft()\n{\n    myservo.write(170); \n    delay(500);\n    int distance = readPing();\n    delay(100);\n    myservo.write(115); \n    return distance;\n    delay(100);\n}\n\nint readPing() { \n  delay(70);\n  int cm = sonar.ping_cm();\n  if(cm==0)\n  {\n    cm = 250;\n  }\n  return cm;\n}\n\nvoid moveStop() {\n  motor1.run(RELEASE); \n  motor2.run(RELEASE);\n  motor3.run(RELEASE);\n  motor4.run(RELEASE);\n} \n  \nvoid moveForward() {\n\n if(!goesForward)\n  {\n    goesForward=true;\n    motor1.run(FORWARD);      \n    motor2.run(FORWARD);\n    motor3.run(FORWARD); \n    motor4.run(FORWARD);     \n   for (speedSet = 0; speedSet < MAX_SPEED; speedSet +=2) // slowly bring the speed up to avoid loading down the batteries too quickly\n   {\n    motor1.setSpeed(speedSet);\n    motor2.setSpeed(speedSet);\n    motor3.setSpeed(speedSet);\n    motor4.setSpeed(speedSet);\n    delay(5);\n   }\n  }\n}\n\nvoid moveBackward() {\n    goesForward=false;\n    motor1.run(BACKWARD);      \n    motor2.run(BACKWARD);\n    motor3.run(BACKWARD);\n    motor4.run(BACKWARD);  \n  for (speedSet = 0; speedSet < MAX_SPEED; speedSet +=2) // slowly bring the speed up to avoid loading down the batteries too quickly\n  {\n    motor1.setSpeed(speedSet);\n    motor2.setSpeed(speedSet);\n    motor3.setSpeed(speedSet);\n    motor4.setSpeed(speedSet);\n    delay(5);\n  }\n}  \n\nvoid turnRight() {\n  motor1.run(FORWARD);\n  motor2.run(FORWARD);\n  motor3.run(BACKWARD);\n  motor4.run(BACKWARD);     \n  delay(500);\n  motor1.run(FORWARD);      \n  motor2.run(FORWARD);\n  motor3.run(FORWARD);\n  motor4.run(FORWARD);      \n} \n \nvoid turnLeft() {\n  motor1.run(BACKWARD);     \n  motor2.run(BACKWARD);  \n  motor3.run(FORWARD);\n  motor4.run(FORWARD);   \n  delay(500);\n  motor1.run(FORWARD);     \n  motor2.run(FORWARD);\n  motor3.run(FORWARD);\n  motor4.run(FORWARD);\n}",
+            "circuit": "",
+            "evaluation": "The project is successful if the robot car correctly avoids obstacles by reading ultrasonic sensor signals and adjusting its motors accordingly. Students should be able to explain how the sensor detects distance, how the Arduino processes this data, and how motor control decisions are made. This enhances understanding of embedded electronics, robot behavior, and control systems. :contentReference[oaicite:1]{index=1}"
+          },
+          {
+            "id": "arduino002",
+            "category": "arduino",
+            "title": "Smart Waste Management System – Dry & Wet Waste Segregation",
+            "thumb": "assets/arduino/ard002.png",
+            "duration": "13:46",
+            "channel": "YouTube",
+            "video": "https://www.youtube.com/embed/qFOtiU0P3Ys",
+            "introduction": "This Arduino‑based smart waste management project automatically differentiates between dry and wet waste using sensor data. The moisture sensor checks moisture content to classify waste, and a servo mechanism positions waste into the appropriate compartment. An ultrasonic sensor can also be incorporated to monitor bin fill levels, making the system both practical and educational for embedded systems and environmental applications. :contentReference[oaicite:0]{index=0}",
+            "apparatus": [
+              "Arduino Uno – https://amzn.to/3EsEcKr",
+              "Soil Moisture Sensor – https://amzn.to/42Gx5rF",
+              "Ultrasonic Sensor & Servo Motor – https://amzn.to/3Q573qE",
+              "Jumper Wires – https://amzn.to/4hJmhNV",
+              "Cardboard",
+              "Masking tape",
+              "Plastic box",
+              "Chart paper",
+              "Hot glue",
+              "Jumper wires quantity: 11 male‑to‑female, 1 female‑to‑female, 3 male‑to‑male"
+            ],
+            "procedure": "",
+            "code": "#include <Servo.h>\nServo servo1;\nconst int trigPin = 12;\nconst int echoPin = 11;\nlong duration;\nint distance=0;\nint potPin = A0;\nint soil=0;\nint fsoil;\nint maxDryValue=1; //this value decides how much humidity require to treat waste as wet object\nint Ultra_Distance=15; //set Distance between Ultrasonic and moisture(soil) sensor in cm\n\nvoid setup()\n{\n  Serial.begin(9600);\n  pinMode(trigPin, OUTPUT);\n  pinMode(echoPin, INPUT);\n  servo1.attach(8);\n  Serial.println(\"Soil Sensor Ultrasonic Servo\");\n}\n\nvoid loop()\n{\n  int soil=0;\n  for(int i=0;i<2;i++)\n  {\n    digitalWrite(trigPin, LOW);\n    delayMicroseconds(7);\n    digitalWrite(trigPin, HIGH);\n    delayMicroseconds(10);\n    digitalWrite(trigPin, LOW);\n    delayMicroseconds(10);\n    duration = pulseIn(echoPin, HIGH);\n    distance= duration*0.034/2+distance;\n    delay(10);\n  }\n\n  distance=distance/2;\n\n  if (distance <Ultra_Distance && distance>1)\n  {\n    delay(1000);\n    for(int i=0;i<3;i++)\n    {\n      soil = analogRead(potPin);\n      soil = constrain(soil, 485, 1023);\n      fsoil = (map(soil, 485, 1023, 100, 0))+fsoil;\n      delay(75);\n    }\n    fsoil=fsoil/3;\n\n    Serial.print(\"Humidity: \");\n    Serial.print(fsoil);\n    Serial.print(\"% \");\n    Serial.print(\"Distance: \");\n    Serial.print(distance);\n    Serial.println(\" cm\");\n\n    if(fsoil>maxDryValue)\n    {\n      delay(1000);\n      Serial.println(\" ==> WET Waste\");\n      servo1.write(170);\n      delay(3000);\n    }\n    else\n    {\n      delay(1000);\n      Serial.println(\" ==> Dry Waste\");\n      servo1.write(10);\n      delay(3000);\n    }\n\n    servo1.write(90);\n  }\n  distance=0;\n  fsoil=0;\n  delay(1000);\n}",
+            "circuit": "",
+            "evaluation": "The project is successful if the system can correctly classify and segregate dry and wet waste when items are placed in the input area. Students should be able to explain how moisture sensing helps determine the type of waste and how the Arduino controls the servo mechanism to direct the waste into the proper compartment. This reinforces practical learning of sensors, actuators, and embedded control logic. :contentReference[oaicite:1]{index=1}"
+          },
+          {
+            "id": "arduino003",
+            "category": "arduino",
+            "title": "Smart Dustbin – Arduino Ultrasonic Servo Project",
+            "thumb": "assets/arduino/ard003.png",
+            "duration": "09:53",
+            "channel": "YouTube",
+            "video": "https://www.youtube.com/embed/eN4J0L_2wKc",
+            "introduction": "This Arduino‑based Smart Dustbin project uses an ultrasonic sensor to detect the presence of objects near the bin and a servo motor to automatically open and close the lid. When a user approaches within a set distance threshold, the ultrasonic sensor triggers the Arduino to activate the servo, lifting the lid for touchless waste disposal. This automation enhances hygiene and demonstrates practical interfacing of sensors and actuators with the Arduino platform, making the project ideal for science fairs and embedded systems learning.",
+            "apparatus": [
+              "Arduino Uno",
+              "Servo motor",
+              "Ultrasonic sensor",
+              "Jumper wires",
+              "Cardboard",
+              "Masking tape",
+              "Plastic bin",
+              "Chart paper",
+              "Hot glue"
+            ],
+            "procedure": "",
+            "code": "#include <Servo.h> //servo library\nServo servo;\nint trigPin = 5;\nint echoPin = 6;\nint servoPin = 7;\nint led= 10;\nlong duration, dist, average;\nlong aver[3]; //array for average\n\nvoid setup() {\n  Serial.begin(9600);\n  servo.attach(servoPin);\n  pinMode(trigPin, OUTPUT);\n  pinMode(echoPin, INPUT);\n  servo.write(0); //close lid on power on\n  delay(100);\n  servo.detach();\n}\n\nvoid measure() {\n  digitalWrite(led,HIGH);\n  digitalWrite(trigPin, LOW);\n  delayMicroseconds(5);\n  digitalWrite(trigPin, HIGH);\n  delayMicroseconds(15);\n  digitalWrite(trigPin, LOW);\n  pinMode(echoPin, INPUT);\n  duration = pulseIn(echoPin, HIGH);\n  dist = (duration/2) / 29.1; //obtain distance in cm\n}\n\nvoid loop() {\n  for (int i=0;i<=2;i++) { //average distance\n    measure();\n    aver[i]=dist;\n    delay(10); //delay between measurements\n  }\n  dist=(aver[0]+aver[1]+aver[2])/3;\n\n  if (dist < 50) { //distance threshold to open lid\n    servo.attach(servoPin);\n    delay(1);\n    servo.write(0);\n    delay(3000);\n    servo.write(150);\n    delay(1000);\n    servo.detach();\n  }\n  Serial.print(dist);\n}",
+            "circuit": "",
+            "evaluation": "The project is considered successful if the dustbin lid automatically opens when an object (like a hand) approaches within the sensor’s detection range and closes again after disposal. Students should be able to explain how the ultrasonic sensor measures distance and how the Arduino controls the servo motor in response. This project reinforces fundamentals of sensing, decision making, and actuation in real‑world applications."
+          },
+          {
+            "id": "arduino004",
+            "category": "Arduino",
+            "title": "Car Parking System using Arduino and IR Sensor",
+            "thumb": "assets/arduino/ard004.png",
+            "duration": "05:07",
+            "channel": "Nakul Sahu Art",
+            "video": "https://www.youtube.com/embed/ecKQG73aWNw",
+            "introduction": "This Arduino-based Car Parking System project uses IR sensors to detect vehicle presence and a servo motor to simulate gate operation. A 16x2 LCD displays the parking status, providing real-time feedback on whether a parking spot is occupied or free. The system demonstrates practical automation, sensor interfacing, and display control, making it an ideal project for learning embedded system concepts and smart infrastructure applications.",
+            "apparatus": [
+              "Arduino UNO – 1",
+              "16x2 LCD display – 1",
+              "Servo motor – 1",
+              "IR sensor – 2",
+              "Male-to-female jumper – 12",
+              "Male-to-male jumper – 3",
+              "Female-to-female jumper – 4",
+              "Cardboard",
+              "Masking tape",
+              "Double tape"
+            ],
+            "procedure": "follow the steps given in video",
+            "code": "#include <Wire.h>\n#include <LiquidCrystal_I2C.h>\nLiquidCrystal_I2C lcd(0x27,16,2);\n#include <Servo.h>\nServo myservo;\n\nint IR1 = 2;\nint IR2 = 3;\nint Slot = 4; //Total number of parking Slots\nint flag1 = 0;\nint flag2 = 0;\n\nvoid setup() {\n  Serial.begin(9600);\n  lcd.init(); //initialize the lcd\n  lcd.backlight(); //open the backlight\n  pinMode(IR1, INPUT);\n  pinMode(IR2, INPUT);\n  myservo.attach(4);\n  myservo.write(100);\n  lcd.setCursor(0,0);\n  lcd.print(\" ARDUINO \");\n  lcd.setCursor(0,1);\n  lcd.print(\" PARKING SYSTEM \");\n  delay(2000);\n  lcd.clear();\n}\n\nvoid loop(){\n  if(digitalRead(IR1) == LOW && flag1==0){\n    if(Slot>0){\n      flag1=1;\n      if(flag2==0){\n        myservo.write(0);\n        Slot = Slot-1;\n      }\n    } else {\n      lcd.setCursor(0,0);\n      lcd.print(\" SORRY :( \");\n      lcd.setCursor(0,1);\n      lcd.print(\" Parking Full \");\n      delay(3000);\n      lcd.clear();\n    }\n  }\n\n  if(digitalRead(IR2) == LOW && flag2==0){\n    flag2=1;\n    if(flag1==0){\n      myservo.write(0);\n      Slot = Slot+1;\n    }\n  }\n\n  if(flag1==1 && flag2==1){\n    delay(1000);\n    myservo.write(100);\n    flag1=0;\n    flag2=0;\n  }\n\n  lcd.setCursor(0,0);\n  lcd.print(\" WELCOME! \");\n  lcd.setCursor(0,1);\n  lcd.print(\"Slot Left: \");\n  lcd.print(Slot);\n}",
+            "circuit": "",
+            "evaluation": "The project is successful if the system correctly detects vehicles using IR sensors, updates the LCD display with parking status, and controls the servo motor to open or close the gate accordingly. Students should be able to explain the operation of IR sensors, the interfacing of LCD with Arduino, and how the servo motor responds to sensor inputs, reinforcing understanding of automation and embedded system principles."
+          },
+          {
+            "id": "arduino005",
+            "category": "arduino",
+            "title": "Smart Dustbin Waste Segregation System – Dry, Wet, Metal Detection",
+            "thumb": "assets/arduino/ard005.png",
+            "duration": "12:17",
+            "channel": "Nakul Sahu Art",
+            "video": "https://www.youtube.com/embed/PZzwN_wxQWY",
+            "introduction": "This Arduino-based Smart Dustbin project automatically segregates waste into dry, wet, and metal categories using a combination of IR sensors, a PNP proximity sensor, a servo motor, and a stepper motor. Moisture readings from a soil sensor help differentiate wet and dry waste, while the proximity sensor detects metallic objects. The stepper motor positions bins or lids, and a buzzer provides feedback. This project demonstrates practical embedded system applications in automated waste management and IoT-based smart infrastructure.",
+            "apparatus": [
+              "Arduino UNO",
+              "Proximity Sensor (PNP NO)",
+              "IR Sensor",
+              "Raindrop Sensor",
+              "Stepper Motor",
+              "5mm Shaft Adapter",
+              "Servo Motor",
+              "Buzzer",
+              "Jumper wires",
+              "Breadboard",
+              "Sunboard",
+              "MDF board",
+              "3.7x2 Power Supply box",
+              "3.7v Li battery",
+              "Plywood",
+              "PVC pipe and connector",
+              "Plastic containers",
+              "Soldering iron",
+              "Hot glue"
+            ],
+            "procedure": "",
+            "code": "#include <CheapStepper.h>\n#include <Servo.h>\n\nServo servo1;\n\n#define IR_PIN 5\n#define PROXI_PIN 6\n#define BUZZER 12\nint potPin = A0;\n\nint fsoil = 0;\nCheapStepper stepper(8, 9, 10, 11);\n\nvoid setup() {\n  Serial.begin(9600);\n  pinMode(PROXI_PIN, INPUT);\n  pinMode(IR_PIN, INPUT);\n  pinMode(BUZZER, OUTPUT);\n  servo1.attach(7);\n  stepper.setRpm(17);\n  servo1.write(180);\n  delay(1000);\n  servo1.write(70);\n  delay(1000);\n  Serial.println(\"System Ready...\");\n}\n\nvoid loop() {\n  fsoil = 0;\n  int proxiState = digitalRead(PROXI_PIN);\n  int irState = digitalRead(IR_PIN);\n\n  if (proxiState == HIGH) {\n    Serial.println(\"Metal detected!\");\n    tone(BUZZER, 1000, 1000);\n    stepper.moveDegreesCW(240);\n    delay(1500);\n    stepper.stop();\n    servo1.write(180);\n    delay(1000);\n    servo1.write(70);\n    delay(1000);\n    stepper.moveDegreesCCW(240);\n    delay(1500);\n    stepper.stop();\n  } else if (irState == LOW) {\n    tone(BUZZER, 1000, 300);\n    delay(500);\n    int totalSoil = 0;\n    for (int i = 0; i < 3; i++) {\n      int soil = analogRead(potPin);\n      soil = constrain(soil, 485, 1023);\n      totalSoil += map(soil, 485, 1023, 100, 0);\n      delay(75);\n    }\n    fsoil = totalSoil / 3;\n    Serial.print(\"Moisture: \");\n    Serial.print(fsoil);\n    Serial.println(\"%\");\n    if (fsoil > 20) {\n      Serial.println(\"Wet Waste Detected\");\n      tone(BUZZER, 1200, 300);\n      stepper.moveDegreesCW(120);\n      delay(1000);\n      stepper.stop();\n      servo1.write(180);\n      delay(1000);\n      servo1.write(70);\n      delay(1000);\n      stepper.moveDegreesCCW(120);\n      delay(1000);\n      stepper.stop();\n    } else {\n      Serial.println(\"Dry Waste Detected\");\n      tone(BUZZER, 800, 300);\n      servo1.write(180);\n      delay(1000);\n      servo1.write(70);\n      delay(1000);\n    }\n  } else {\n    stepper.stop();\n  }\n  delay(200);\n}",
+            "circuit": "",
+            "evaluation": "The project is successful if the dustbin accurately detects and segregates metal, wet, and dry waste into the correct compartments. Students should be able to explain how the IR and proximity sensors work, how soil/moisture readings differentiate wet and dry waste, and how the servo and stepper motors are controlled by the Arduino. This project reinforces automation, embedded system control, and practical applications in smart waste management."
+          },
+          {
+            "id": "arduino006",
+            "category": "Arduino",
+            "title": "Automatic Waste Segregator v3.0 – Dry, Wet, Metal Detection",
+            "thumb": "assets/arduino/ard006.png",
+            "duration": "14:44",
+            "channel": "Nakul Sahu Art",
+            "video": "https://www.youtube.com/embed/zRCbVGbCni8",
+            "introduction": "This Arduino-based Automatic Waste Segregator v3.0 sorts dry, wet, and metal waste automatically using IR sensors, proximity sensors, raindrop sensors, and multiple servo motors. The system detects waste type within a short time window and opens the corresponding bin flap with visual (LED) and audio (buzzer) feedback. This project demonstrates practical embedded system applications in smart waste management and enhances learning about sensor interfacing, actuator control, and real-world automation.",
+            "apparatus": [
+              "Arduino Uno",
+              "Servo Motor",
+              "IR Sensor",
+              "Raindrop Sensor",
+              "Proximity Sensor (PNP NO)",
+              "Jumper wires",
+              "Breadboard",
+              "Buzzer",
+              "LED 5 mm",
+              "3.7v Li battery",
+              "Battery box with switch",
+              "Cardboard",
+              "Hot glue gun",
+              "Paper",
+              "Glue",
+              "Masking tape"
+            ],
+            "procedure": "",
+            "code": "#include <Servo.h>\n\nconst int IR_SENSOR_PIN = 2;\nconst int METAL_SENSOR_PIN = 3;\nconst int RAINDROP_PIN = A0;\nconst int SERVO_WET_PIN = 9;\nconst int SERVO_METAL_PIN = 10;\nconst int SERVO_DRY_PIN = 11;\nconst int LED_WET_PIN = 6;\nconst int LED_METAL_PIN = 7;\nconst int LED_DRY_PIN = 4;\nconst int BUZZER_PIN = 8;\n\nconst int WET_THRESHOLD = 600;\nconst int OPEN_ANGLE = 90;\nconst int CLOSE_ANGLE = 0;\nconst unsigned long FLAP_DELAY = 3000;\nconst unsigned long SENSING_TIME = 2000;\n\nServo servoWet;\nServo servoMetal;\nServo servoDry;\n\nvoid setup() {\n  Serial.begin(9600);\n  pinMode(IR_SENSOR_PIN, INPUT);\n  pinMode(METAL_SENSOR_PIN, INPUT);\n  pinMode(LED_WET_PIN, OUTPUT);\n  pinMode(LED_METAL_PIN, OUTPUT);\n  pinMode(LED_DRY_PIN, OUTPUT);\n  pinMode(BUZZER_PIN, OUTPUT);\n\n  servoWet.attach(SERVO_WET_PIN);\n  servoMetal.attach(SERVO_METAL_PIN);\n  servoDry.attach(SERVO_DRY_PIN);\n  closeAll();\n  Serial.println(\"System Ready...\");\n}\n\nvoid loop() {\n  if (!isIRDetected()) return;\n  Serial.println(\"IR Detected!\");\n  activateBeep();\n  delay(200);\n  bool wet = false;\n  bool metal = false;\n  unsigned long detectStart = millis();\n\n  while (millis() - detectStart < SENSING_TIME) {\n    int wetValue = analogRead(RAINDROP_PIN);\n    wet = (wetValue < WET_THRESHOLD);\n    metal = isMetalDetected();\n    Serial.print(\"Raindrop:\");\n    Serial.print(wetValue);\n    Serial.print(\" Metal:\");\n    Serial.println(metal);\n    if (wet || metal) break;\n  }\n\n  if (wet) openWet();\n  else if (metal) openMetal();\n  else openDry();\n\n  delay(FLAP_DELAY);\n  closeAll();\n}\n\nbool isIRDetected() { return digitalRead(IR_SENSOR_PIN) == LOW; }\nbool isMetalDetected() { return digitalRead(METAL_SENSOR_PIN) == HIGH; }\nvoid activateBeep() { digitalWrite(BUZZER_PIN, HIGH); delay(150); digitalWrite(BUZZER_PIN, LOW); }\nvoid openWet() { servoWet.write(OPEN_ANGLE); digitalWrite(LED_WET_PIN, HIGH); activateBeep(); }\nvoid openMetal() { servoMetal.write(OPEN_ANGLE); digitalWrite(LED_METAL_PIN, HIGH); activateBeep(); }\nvoid openDry() { servoDry.write(OPEN_ANGLE); digitalWrite(LED_DRY_PIN, HIGH); activateBeep(); }\nvoid closeAll() { servoWet.write(CLOSE_ANGLE); servoMetal.write(CLOSE_ANGLE); servoDry.write(CLOSE_ANGLE); digitalWrite(LED_WET_PIN, LOW); digitalWrite(LED_METAL_PIN, LOW); digitalWrite(LED_DRY_PIN, LOW); digitalWrite(BUZZER_PIN, LOW); }",
+            "circuit": "",
+            "evaluation": "The project is successful if the dustbin accurately detects and segregates dry, wet, and metal waste. Students should be able to explain how the IR, metal, and raindrop sensors work, how the Arduino controls multiple servos, and how LED and buzzer feedback are used. This reinforces automation, embedded system concepts, and practical smart waste management solutions."
+          }
+
+
+
+
+          
+
+]

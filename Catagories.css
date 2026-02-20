@@ -1,0 +1,857 @@
+/* =========================================================
+   Catagories.css
+   YouTube-style grid + modal viewer
+   (Header/Buttons/Footer come from home.css)
+   ========================================================= */
+
+/* ---------- Page top ---------- */
+.page-top{
+  padding-top: 20px;
+  padding-bottom: 0;
+}
+.page-head{
+  margin-bottom: 12px;
+}
+.page-title{
+  font-family: Poppins, Inter, sans-serif;
+  font-size: clamp(28px, 2.6vw, 44px);
+  letter-spacing: -0.6px;
+  font-weight: 800;
+}
+
+/* ---------- Controls row ---------- */
+.top-controls{
+  display:flex;
+  gap: 14px;
+  align-items:center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 12px;
+  margin-bottom: 8px;
+}
+
+.chip-row{ display:flex; gap: 10px; flex-wrap:wrap; }
+.chip{
+  border: 1px solid var(--border);
+  background: var(--panel2);
+  color: var(--muted);
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-weight: 750;
+  cursor:pointer;
+}
+.chip.active{
+  background: rgba(0,212,255,.14);
+  border-color: rgba(0,212,255,.32);
+  color: var(--text);
+}
+
+.search input{
+  width: min(520px, 86vw);
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--panel2);
+  color: var(--text);
+  outline: none;
+}
+
+/* =========================================================
+   YT GRID (cards)
+   ========================================================= */
+
+.yt-grid{
+  display:grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  align-items:start;
+  padding-bottom: 20px;
+  margin-top: 0;
+}
+
+/* Each card uses a button hit area so whole card is clickable */
+.yt-card{
+  border-radius: 16px;
+}
+
+.yt-hit{
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+}
+
+.yt-thumb{
+  position: relative;
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.08);
+  background: var(--img); /* NO GRADIENT - just clean image */
+  background-size: cover;
+  background-position: center;
+
+  /* YouTube-like 16:9 thumbnail sizing */
+  aspect-ratio: 16 / 9; /* keeps perfect thumb ratio [web:218] */
+}
+
+.yt-duration{
+  position:absolute;
+  right: 10px;
+  bottom: 10px;
+  font-size: 12px;
+  font-weight: 750;
+  padding: 4px 8px;
+  border-radius: 10px;
+  background: rgba(0,0,0,.62);
+  border: 1px solid rgba(255,255,255,.10);
+  color: rgba(255,255,255,.90);
+}
+
+/* Meta row below thumbnail */
+.yt-meta{
+  display:flex;
+  gap: 10px;
+  margin-top: 8px;
+  align-items:flex-start;
+}
+
+.yt-avatar{
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  overflow:hidden;
+  border: 1px solid var(--border);
+  background: var(--panel2);
+  flex: 0 0 auto;
+}
+.yt-avatar img{
+  width:100%;
+  height:100%;
+  object-fit: cover;
+  display:block;
+}
+
+.yt-text{ min-width: 0; }
+.yt-title{
+  font-weight: 850;
+  letter-spacing: -0.2px;
+  line-height: 1.25;
+  overflow: hidden;
+
+  /* Modern */
+  line-clamp: 2; /* [web:224] */
+
+  /* Legacy fallback */
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+
+.yt-sub{
+  margin-top: 4px;
+  font-size: 13px;
+  line-height: 1.35;
+  display:flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items:center;
+}
+
+.yt-dot{ opacity: .55; }
+
+.yt-more{
+  margin-left: auto;
+  color: rgba(238,242,255,.75);
+  padding: 6px 8px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+}
+.yt-hit:hover .yt-more{
+  border-color: rgba(255,255,255,.10);
+  background: rgba(255,255,255,.04);
+}
+
+.yt-hit:hover .yt-thumb{
+  border-color: rgba(0, 213, 255, 0.75);
+  box-shadow: none; /* Remove glow */
+}
+
+/* =========================================================
+   VIEWER MODAL (dialog)
+   ========================================================= */
+
+.viewer{
+  width: min(1200px, 96vw);
+  max-width: 1200px;
+  border: 1px solid rgba(255,255,255,.14);
+  background: color-mix(in oklab, var(--bg) 80%, rgba(0,0,0,.20));
+  border-radius: 18px;
+  padding: 14px;
+  box-shadow: 0 40px 120px rgba(0,0,0,.65);
+}
+
+/* Backdrop behind dialog (blur + dark) [web:191] */
+.viewer::backdrop{
+  background: rgba(0,0,0,.55);
+  backdrop-filter: blur(10px);
+}
+
+/* Top bar inside dialog */
+.viewer-top{
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 12px;
+}
+
+.viewer-title{
+  font-family: Poppins, Inter, sans-serif;
+  font-weight: 850;
+  letter-spacing: -0.3px;
+  font-size: 16px;
+}
+.viewer-kicker{ font-size: 12px; }
+
+/* Desktop layout: video left, panels right */
+.viewer-grid{
+  display:grid;
+  grid-template-columns: 1.6fr 1fr; /* ~60/40 (close to yt watch layout) */
+  gap: 14px;
+  align-items: start;
+}
+
+/* Watch left */
+.watch-frame{
+  border-radius: 16px;
+  overflow:hidden;
+  border: 1px solid rgba(255,255,255,.10);
+  background: #000;
+}
+
+/* Keep video 16:9 */
+.watch-frame iframe{
+  width: 100%;
+  aspect-ratio: 16 / 9; /* [web:218] */
+  border: 0;
+  display:block;
+}
+
+.watch-meta{
+  margin-top: 8px;
+  padding: 4px 2px 0;
+}
+
+.watch-h2{
+  font-family: Poppins, Inter, sans-serif;
+  font-weight: 850;
+  letter-spacing: -0.35px;
+  line-height: 1.2;
+  font-size: 18px;
+}
+
+.watch-sub{
+  margin-top: 6px;
+  font-size: 13px;
+  display:flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items:center;
+}
+
+/* Right side: readable panels (fixed) */
+.watch-side{
+  position: relative;
+  top: auto;
+  align-self: start;
+
+  max-height: calc(100vh - 140px);
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  padding-right: 6px;
+}
+
+
+.acc{
+  margin-top: 10px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  border-radius: 14px;
+  overflow:hidden;
+}
+.acc summary{
+  padding: 10px 12px;
+  cursor: pointer;
+  font-weight: 800;
+}
+.acc-body{
+  padding: 0 12px 10px;
+  color: var(--muted);
+}
+
+.code{
+  margin: 0;
+  padding: 0 12px 12px;
+  white-space: pre-wrap;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  color: rgba(238,242,255,.86);
+}
+
+/* Referral Links Styling */
+.referral-item{
+  margin-bottom: 10px;
+}
+
+.referral-item:last-child{
+  margin-bottom: 0;
+}
+
+.referral-link{
+  display: block;
+  padding: 12px;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 12px;
+  background: rgba(255,255,255,.04);
+  text-decoration: none;
+  color: var(--text);
+  transition: all 200ms ease;
+  position: relative;
+}
+
+.referral-link:hover{
+  background: rgba(255,255,255,.08);
+  border-color: rgba(0,212,255,.35);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,212,255,.15);
+}
+
+.referral-name{
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--text);
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+
+.referral-desc{
+  font-size: 12px;
+  color: rgba(238,242,255,.75);
+  line-height: 1.4;
+  margin-top: 4px;
+}
+
+.referral-icon{
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  font-size: 16px;
+  color: rgba(0,212,255,.8);
+  opacity: 0.7;
+  transition: opacity 200ms ease, transform 200ms ease;
+}
+
+.referral-link:hover .referral-icon{
+  opacity: 1;
+  transform: translate(2px, -2px);
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1100px){
+  .yt-grid{
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .viewer{
+    width: min(980px, 96vw);
+  }
+  .viewer-grid{
+    grid-template-columns: 1fr; /* stack like phone/tablet */
+  }
+  .watch-side{
+    position: relative;
+    top: auto;
+    max-height: none;
+    overflow: visible;
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 560px){
+  .yt-grid{
+    grid-template-columns: 1fr;
+  }
+
+  .viewer{
+    width: 100vw;
+    max-width: none;
+    border-radius: 0;
+    border-left: none;
+    border-right: none;
+  }
+
+  .viewer-top{
+    top: 0;
+    background: color-mix(in oklab, var(--bg) 85%, transparent);
+    border-bottom: 1px solid rgba(255,255,255,.10);
+    padding-top: 10px;
+    z-index: 2;
+  }
+}
+
+/* =========================================================
+   FULLSCREEN VIEWER OVERRIDES (paste at END)
+   Makes dialog feel like a real watch page, not a small box.
+   ========================================================= */
+
+.viewer{
+  /* FULLSCREEN */
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  min-height: 100dvh;
+
+  /* IMPORTANT: remove browser default limits */
+  max-width: none;
+  max-height: 100dvh;
+
+  margin: 0;
+  border-radius: 0;
+
+  /* Professional look */
+  padding: 18px 18px 22px;
+  border: none;
+  background: var(--bg);
+  box-shadow: none;
+
+  overflow-y: auto !important;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.viewer{
+  padding-bottom: calc(22px + env(safe-area-inset-bottom));
+}
+
+/* No blur; just dark overlay behind (or you can even make it transparent) */
+.viewer::backdrop{
+  background: rgba(0,0,0,.78); /* solid dark overlay, not blur [web:209] */
+  backdrop-filter: none;
+}
+
+/* Top bar sticky like app */
+.viewer-top{
+  top: 0;
+  z-index: 5;
+
+  padding: 10px 10px 12px;
+  border-bottom: 1px solid rgba(255,255,255,.10);
+  background: color-mix(in oklab, var(--bg) 92%, transparent);
+}
+
+/* Make title readable */
+.viewer-title,
+.watch-h2{
+  color: var(--text);
+}
+
+/* Main two-column layout (video left BIG, side right) */
+.viewer-grid{
+  display: grid;
+  grid-template-columns: 1.75fr 1fr;
+  gap: 18px;
+
+  height: auto;        /* ✅ LET CONTENT GROW */
+  min-height: 0;
+  overflow: visible;   /* ✅ ALLOW SCROLL */
+}
+
+
+/* Left content */
+.watch-frame{
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.10);
+  background: #000;
+}
+
+/* BIG video */
+.watch-frame iframe{
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  display: block;
+}
+
+/* Meta under video (make readable) */
+.watch-sub,
+.yt-sub{
+  color: rgba(238,242,255,.78);
+}
+
+.watch-side{
+  position: relative;   /* ✅ NOT STICKY */
+  top: auto;
+
+  max-height: none;     /* ✅ NO HEIGHT LOCK */
+  overflow: visible;    /* ✅ FLOW DOWN */
+}
+
+/* Reduce spacing in accordions */
+.acc{
+  margin-top: 8px;
+}
+
+.acc:first-child{
+  margin-top: 0;
+}
+
+/* Accordion cards more “YT like” */
+.acc{
+  border: 1px solid rgba(255,255,255,.10);
+  background: rgba(255,255,255,.06);  /* lighter so text readable */
+}
+
+.acc summary{
+  color: var(--text);
+}
+
+.acc-body{
+  color: rgba(238,242,255,.86); /* brighter than muted */
+}
+
+.code{
+  color: rgba(238,242,255,.92);
+}
+
+/* Mobile: stack video on top, details below full width */
+@media (max-width: 1100px){
+  .watch-side{
+    position: relative;
+    top: auto;
+
+    /* IMPORTANT: keep its own scrolling so it grows down and never overlays */
+    max-height: 60vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    padding-right: 0;
+  }
+}
+
+
+/* =========================================
+   SMALL PHONES: force everything DOWN only
+   (no side column, no sticky, no panel scroll)
+   ========================================= */
+@media (max-width: 560px){
+
+  /* Let the dialog scroll naturally */
+  .viewer{
+    padding: 0 !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Stack layout */
+  .viewer-grid{
+    grid-template-columns: 1fr !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    padding: 12px 14px 40px !important;
+    gap: 14px !important;
+  }
+
+  /* Video part */
+  .watch-frame{
+    border-radius: 12px;
+    width: 100%;
+  }
+  .watch-frame iframe{
+    width: 100%;
+    height: auto;
+    min-height: 220px;
+  }
+
+  /* Right side becomes normal block BELOW video */
+  .watch-side{
+    position: relative !important;
+    top: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    padding-right: 0 !important;
+  }
+
+  /* Optional: keep the top bar visible */
+  .viewer-top{
+    top: 0;
+    z-index: 10;
+    padding: 12px 14px !important;
+    background: var(--bg) !important;
+    border-bottom: 1px solid rgba(255,255,255,.10);
+  }
+}
+
+
+/* Cards: only title, less spacing */
+.yt-meta{ margin-top: 8px; }
+.yt-title-only{ font-size: 15px; }
+
+/* Hide duration bubble if it still exists anywhere */
+.yt-duration{ display:none !important; }
+
+/* Viewer: remove extra padding blocks (desktop only) */
+@media (min-width: 561px) {
+  .viewer{ padding: 12px 14px 16px; }
+  .viewer-top{ padding: 8px 8px 10px; }
+  .viewer-grid{ gap: 12px; }
+}
+
+/* Make text brighter in viewer accordions */
+.acc-body{ color: rgba(238,242,255,.90); }
+
+/* ===== FIX: make project name visible ===== */
+.yt-meta{
+  margin-top: 10px;
+  padding: 0 2px;
+}
+
+.yt-title,
+.yt-title-only{
+  color: var(--text) !important;                 /* force bright text */
+  font-weight: 900;
+  font-size: 16px;
+  line-height: 1.25;
+  letter-spacing: -0.2px;
+  text-shadow: none; /* NO GLOW */
+}
+
+/* If any old clamp/opacity rules are making it faint */
+.yt-text{ opacity: 1 !important; }
+
+/* =========================================================
+   Premium micro-interactions (paste at END)
+   ========================================================= */
+
+/* Make whole card feel clickable */
+.yt-card{
+  border-radius: 18px;
+}
+
+.yt-hit{
+  width: 100%;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  border-radius: 18px;
+}
+
+/* Smooth hover */
+.yt-thumb{
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease; /* [web:390] */
+  border: 1px solid rgba(255,255,255,.10);
+}
+
+.yt-hit:hover .yt-thumb{
+  transform: translateY(-6px) scale(1.01);
+  border-color: rgba(0, 213, 255, 0.75);
+  box-shadow: none; /* Remove glow */
+}
+
+/* Click press feedback */
+.yt-hit:active .yt-thumb{
+  transform: translateY(-2px) scale(0.995);
+  box-shadow: 0 18px 55px rgba(0,0,0,.45);
+}
+
+/* Keyboard focus ring (important for accessibility) [web:384] */
+.yt-hit:focus-visible{
+  outline: 3px solid rgba(0,212,255,.65);
+  outline-offset: 6px;
+}
+
+/* Also highlight title on hover */
+.yt-title,
+.yt-title-only{
+  transition: color 200ms ease, transform 200ms ease; /* [web:390] */
+}
+.yt-hit:hover .yt-title,
+.yt-hit:hover .yt-title-only{
+  transform: translateY(-1px);
+}
+
+/* Dark mode: white text on hover */
+.yt-hit:hover .yt-title,
+.yt-hit:hover .yt-title-only{
+  color: rgba(255,255,255,.98) !important;
+}
+
+/* Light mode: keep dark text on hover */
+body.light .yt-hit:hover .yt-title,
+body.light .yt-hit:hover .yt-title-only{
+  color: var(--text) !important;
+}
+
+/* Viewer close button hover */
+.viewer-close{
+  transition: transform 160ms ease, background 160ms ease, border-color 160ms ease; /* [web:390] */
+}
+.viewer-close:hover{
+  transform: translateY(-1px);
+  border-color: rgba(0,212,255,.35);
+}
+.viewer-close:active{
+  transform: translateY(0px) scale(0.98);
+}
+
+/* Accordion hover + focus */
+.acc{
+  transition: transform 160ms ease, border-color 160ms ease, background 160ms ease; /* [web:390] */
+}
+.acc:hover{
+  border-color: rgba(0,212,255,.22);
+  background: rgba(255,255,255,.07);
+}
+
+.acc summary:focus-visible{
+  outline: 3px solid rgba(0,212,255,.55); /* [web:384] */
+  outline-offset: 4px;
+  border-radius: 12px;
+}
+
+/* Optional: reduce motion if user requests it */
+@media (prefers-reduced-motion: reduce){
+  .yt-thumb,
+  .yt-title,
+  .yt-title-only,
+  .viewer-close,
+  .acc{
+    transition: none !important;
+  }
+} /* respects reduced motion preference [web:399] */
+
+/* =========================================================
+   FIX: Remove dark backgrounds behind titles in light mode
+   ========================================================= */
+
+/* Remove any dark label backgrounds behind titles */
+.yt-title,
+.yt-title-only{
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Light mode: optional clean white pill background for titles */
+body.light .yt-title,
+body.light .yt-title-only{
+  background: rgba(255,255,255,.65);
+  padding: 6px 8px;
+  border-radius: 10px;
+}
+
+
+/* =========================================================
+   FINAL OVERRIDES (paste at VERY END)
+   Fix: mobile should flow DOWN only (no side column, no gaps)
+   ========================================================= */
+
+/* 1) Kill the fullscreen sticky side panel globally.
+   (Your fullscreen block sets .watch-side { position: sticky; ... } which causes the side column feel.)
+*/
+.watch-side{
+  position: relative !important;
+  top: auto !important;
+}
+
+/* 2) Tablet/phone: ensure stacked layout + no side scrolling panel */
+@media (max-width: 1100px){
+  .viewer-grid{
+    grid-template-columns: 1fr !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+  }
+
+  .watch-side{
+    max-height: none !important;
+    overflow: visible !important;
+    padding-right: 0 !important;
+  }
+}
+
+/* 3) Small phones: EVERYTHING DOWN ONLY (scroll the viewer/page) */
+@media (max-width: 560px){
+  .viewer{
+    overflow-y: auto !important;   /* allow whole page to scroll */
+    overflow-x: hidden !important;
+  }
+
+  .viewer-grid{
+    grid-template-columns: 1fr !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+  }
+
+  .watch-side{
+    position: relative !important;
+    top: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+}
+
+/* =========================================================
+   LIGHT MODE FIX: make viewer/accordion text dark
+   (paste at VERY END)
+   ========================================================= */
+
+body.light .viewer,
+body.light .viewer *{
+  color: #111827; /* dark text */
+}
+
+body.light .watch-sub,
+body.light .yt-sub{
+  color: rgba(17,24,39,.75) !important;
+}
+
+/* Accordion */
+body.light .acc summary{
+  color: #111827 !important;
+}
+body.light .acc-body,
+body.light .code{
+  color: rgba(17,24,39,.85) !important;
+}
+
+/* Optional: make accordion card bg lighter so text looks correct */
+body.light .acc{
+  background: rgba(255,255,255,.92) !important;
+  border-color: rgba(17,24,39,.12) !important;
+}
+.social-link{
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.social-ico{
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+  flex: 0 0 14px;
+}
+
+body.light .yt-thumb{ border-color: rgba(0,0,0,.18); }

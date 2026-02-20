@@ -1,0 +1,65 @@
+   {
+    "id": "chem001",
+    "category": "Chemistry",
+    "title": "Acid rain working model",
+    "thumb": "assets/chem/chem001.png",
+    "duration": "8:43",
+    "channel": "Nakul Sahu Art",
+    "video": "https://www.youtube.com/embed/R_J1twu_YIw?si=DDyz0aFn0jlln2v0",
+
+    "introduction": ["This project is a working model demonstrating the process of acid rain. Acid rain, a form of precipitation with elevated acidity levels, is primarily caused by sulfur dioxide (SO₂) and nitrogen oxides (NOₓ) emissions from industrial activities and vehicle exhaust. When these pollutants react with water, oxygen, and other chemicals in the atmosphere, they form sulfuric and nitric acids. These acids then fall to Earth in various forms of precipitation like rain, snow, and fog, or as dry deposits. This model uses a simple system to simulate the water cycle and the formation of acid rain. A water pump circulates water through a transparent tube, representing the evaporation and condensation of water. Fairy lights within a cotton 'cloud' visually represent the condensation process. The 'acid rain' is then simulated as water falls from the cloud onto a landscape with miniature trees. Red light on the factory chimneys is used to visually represent the emission of pollutants like sulfur dioxide (SO₂) and nitrogen dioxide (NO₂)."
+    ],
+    "apparatus": [
+    "Plywood", 
+    "Fairy String Multicolor Lights",
+    "Plastic box",
+    "Toy car's",
+    "Masking/Paper Tape",
+    "Acrylic Colours",
+    "Switch",
+    "Mini Water Pump DIY Kit",
+    "Transparent PVC Tube",
+    "Corrugated Cardboard Sheets",
+    "Chart Paper",
+    "Fevicol",
+    "Soldering Iron Kit",
+    "HOT MELT Glue Gun",
+    "Mobile",
+    "Tripod Stand Holder for Mobile",
+    "Ring Light with Tripod Stand ",
+    "Microphone"
+    ],
+
+    "procedure":"Follow the Video All steps mentioned",
+
+    "code": "",
+    "circuit": "",
+    "evaluation": [
+      "The project effectively demonstrates the core concepts of acid rain formation. The visual representation of the water cycle and the use of colored lights to simulate pollutants are engaging and educational. The model clearly shows the potential impact of acid rain on the environment through the inclusion of miniature trees and the 'trees killed by acid rain' sign.",
+      "However, it is important to note that this is a simplified model. The chemical reactions that occur in the atmosphere to form acid rain are not fully replicated. The use of red light to represent pollutants is a visual aid and does not accurately depict the invisible nature of these gases.",
+      "Overall, this project provides a clear and accessible introduction to the topic of acid rain and its environmental effects. It effectively uses simple materials and visual aids to explain a complex environmental issue."
+    ],
+   
+    "referralLinks":[
+      {
+        "name": "RF Transmitter 434 MHz Module",
+        "url": "https://amzn.to/example-rf-tx",
+        "description": "Wireless RF transmitter module for data transmission"
+      },
+      {
+        "name": "RF Receiver 434 MHz Module",
+        "url": "https://amzn.to/example-rf-rx",
+        "description": "Wireless RF receiver module to receive transmitted data"
+      },
+      {
+        "name": "HT12E Encoder IC",
+        "url": "https://amzn.to/example-ht12e",
+        "description": "Encoder IC for encoding parallel data"
+      },
+      {
+        "name": "HT12D Decoder IC",
+        "url": "https://amzn.to/example-ht12d",
+        "description": "Decoder IC for decoding received data"
+      }
+    ]
+   }
